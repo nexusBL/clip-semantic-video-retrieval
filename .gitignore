@@ -15,3 +15,10 @@ videos/
 .pytest_cache/
 .DS_Store
 "@ | Set-Content .gitignore
+videos/
+*.mp4
+*.avi
+*.mov
+.env
+.venv/
+__pycache__/
