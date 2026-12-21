@@ -1,0 +1,119 @@
+[
+  {
+    "id": "Q01",
+    "text": "Find the indoor waiting area with several rows of benches.",
+    "video_id": "V1",
+    "frame_idx": 1410,
+    "time_s": 47.0,
+    "score": 0.2887,
+    "evidence_file": "Q01_V1_47.000s.jpg"
+  },
+  {
+    "id": "Q02",
+    "text": "Show a large white bus passing through the foreground of a parking lot.",
+    "video_id": "V2",
+    "frame_idx": 555,
+    "time_s": 18.5,
+    "score": 0.2943,
+    "evidence_file": "Q02_V2_18.500s.jpg"
+  },
+  {
+    "id": "Q03",
+    "text": "Find someone riding a bicycle between parked cars.",
+    "video_id": "V2",
+    "frame_idx": 1065,
+    "time_s": 35.5,
+    "score": 0.2926,
+    "evidence_file": "Q03_V2_35.500s.jpg"
+  },
+  {
+    "id": "Q04",
+    "text": "Find a person seated on a pink or red bench near a window.",
+    "video_id": "V1",
+    "frame_idx": 255,
+    "time_s": 8.5,
+    "score": 0.2686,
+    "evidence_file": "Q04_V1_8.500s.jpg"
+  },
+  {
+    "id": "Q05",
+    "text": "Show a pedestrian walking left across the foreground after the bus and bicycle are gone.",
+    "video_id": "V2",
+    "frame_idx": 570,
+    "time_s": 19.0,
+    "score": 0.222,
+    "evidence_file": "Q05_V2_19.000s.jpg"
+  },
+  {
+    "id": "Q06",
+    "text": "Find a camouflage-pattern backpack resting on a black bench.",
+    "video_id": "V1",
+    "frame_idx": 1185,
+    "time_s": 39.5,
+    "score": 0.2262,
+    "evidence_file": "Q06_V1_39.500s.jpg"
+  },
+  {
+    "id": "Q07",
+    "text": "Show a small red fire hydrant on grass at the edge of a parking lot.",
+    "video_id": "V2",
+    "frame_idx": 1650,
+    "time_s": 55.0,
+    "score": 0.2395,
+    "evidence_file": "Q07_V2_55.000s.jpg"
+  },
+  {
+    "id": "Q08",
+    "text": "Find the silver drink dispensers on a table near the gym bleachers.",
+    "video_id": "V4",
+    "frame_idx": 345,
+    "time_s": 11.5,
+    "score": 0.2586,
+    "evidence_file": "Q08_V4_11.500s.jpg"
+  },
+  {
+    "id": "Q09",
+    "text": "Find the orange snack packets on a folding table near lockers.",
+    "video_id": "V4",
+    "frame_idx": 630,
+    "time_s": 21.0,
+    "score": 0.2887,
+    "evidence_file": "Q09_V4_21.000s.jpg"
+  },
+  {
+    "id": "Q10",
+    "text": "Show a person in a red top standing on the wooden gym floor to the left of the entire block of chairs.",
+    "video_id": "V3",
+    "frame_idx": 0,
+    "time_s": 0.0,
+    "score": 0.3084,
+    "evidence_file": "Q10_V3_0.000s.jpg"
+  },
+  {
+    "id": "Q11",
+    "text": "Find a person in a black jacket, green shoes and a high bun bending over a bag on the floor.",
+    "video_id": "V1",
+    "frame_idx": 120,
+    "time_s": 4.0,
+    "score": 0.2791,
+    "evidence_file": "Q11_V1_4.000s.jpg"
+  },
+  {
+    "id": "Q12",
+    "text": "Find someone in light blue reaching toward the drinks on the table next to the gym bleachers.",
+    "video_id": "V3",
+    "frame_idx": 240,
+    "time_s": 8.0,
+    "score": 0.2821,
+    "evidence_file": "Q12_V3_8.000s.jpg"
+  },
+  {
+    "id": "Q13",
+    "text": "Find a person in a blue shirt getting up from the chair behind the snack table.",
+    "video_id": "V4",
+    "frame_idx": 1740,
+    "time_s": 58.0,
+    "score": 0.2943,
+    "evidence_file": "Q13_V4_58.000s.jpg"
+  }
+]

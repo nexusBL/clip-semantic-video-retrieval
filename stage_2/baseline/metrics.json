@@ -1,0 +1,28 @@
+{
+  "index_dir": "stage_2\\baseline\\index",
+  "model_name": "openai/clip-vit-base-patch32",
+  "device": "cuda:0 (NVIDIA GeForce RTX 3050 Laptop GPU)",
+  "num_frames_searched": 480,
+  "index_load_ms": 29.16,
+  "model_load_ms": 25353.765,
+  "num_queries_total": 13,
+  "num_queries_valid": 13,
+  "num_queries_invalid": 0,
+  "warm_query_latencies_ms": [
+    26.297,
+    31.734,
+    25.664,
+    26.069,
+    36.041,
+    26.323,
+    24.765,
+    26.272,
+    46.358,
+    33.074,
+    35.283,
+    26.416,
+    26.549
+  ],
+  "avg_warm_query_latency_ms": 30.065,
+  "total_search_ms": 1331.214
+}

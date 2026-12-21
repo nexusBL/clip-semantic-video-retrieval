@@ -6,7 +6,7 @@ A reproducible Stage 1 semantic video retrieval baseline built with PyTorch, Hug
 
 - Stage 0: Research — Completed
 - Stage 1: Baseline semantic retrieval — Completed
-- Stage 2: Pending
+- Stage 2: Multi-crop tiled CLIP retrieval & evaluation — Completed (mixed result; see below)
 - Stage 3: Pending
 - Stage 4: Pending
 
@@ -193,7 +193,64 @@ See [reports/stage1_report.md](reports/stage1_report.md) for visual verification
    python -m pytest -v
    ```
 
-   Latest verified result: **12 passed in 46.83s** (includes an isolated fresh-process CLI search test with `videos/` absent).
+   Latest verified result: **16 passed** (12 Stage 1 tests + 4 Stage 2 multi-crop tests, including an isolated fresh-process Stage 1 CLI search test with `videos/` absent).
+
+## Stage 2 — Multi-Crop Tiled CLIP Retrieval
+
+Stage 2 extends evaluation to four videos (`V1`–`V4`, 480 frames at `0.5 s`) and thirteen queries (`Q01`–`Q05` from Stage 1 + `Q06`–`Q13` from `stage_2/queries.json`). All Stage 1 source files, outputs, and `stage_2/baseline/` remain untouched; the multi-crop experiment runs through separate modules (`src/multicrop.py`, `src/multicrop_indexer.py`, `src/multicrop_retriever.py`, and `stage2_main.py`).
+
+### Why Multi-Crop Was Introduced
+
+On the frozen Stage 1 baseline (`stage_2/baseline/`), `Q11` (*person in a black jacket, green shoes, and high bun bending over a bag on the floor*) missed completely (`V1 @ 4.0s`, all top-10 from `V1`, true window `V4 @ 27–35s` ranked `#138 / 480`). The subject occupies only `~1.6%` of the `1920×1072` frame (`~28×52 px` in CLIP's `224×224` center crop). A read-only crop probe raised `V4 @ 30.0s` from `0.2396` to `0.2842`, motivating overlapping spatial tiling.
+
+### Architecture & Commands
+
+Each sampled frame emits `7` L2-normalized `512`-d CLIP embeddings: `1` full-frame view (`crop_id="full"`) plus a `3×2` overlapping tile grid (`overlap=0.20`, covering all four edges). Every embedding records `parent_frame_id`, `video_id`, `frame_idx`, `time_s`, `crop_id`, and `crop_box`. Search scores each unique parent frame once with:
+
+```text
+score = alpha * global_similarity + (1 - alpha) * max_crop_similarity
+```
+
+Run from the repository root (supplying a directory containing `V1.mp4`–`V4.mp4`):
+
+```bash
+# 1. Build multi-crop index
+python stage2_main.py index --videos <videos_v1_to_v4> --out stage_2/improved/index --interval 0.5 --batch-size 28 --crop-cols 3 --crop-rows 2 --crop-overlap 0.20
+
+# 2. Search (fresh process, no videos required)
+python stage2_main.py search --index stage_2/improved/index --queries stage_2/baseline/queries_all.json --out stage_2/improved/answers.json --alpha 0.5 --metrics-out stage_2/improved/metrics.json --details-out stage_2/improved/detailed_results.json --top-k-details 10
+
+# 3. Generate contact sheet
+python stage2_main.py visualize --videos <videos_v1_to_v4> --answers stage_2/improved/answers.json --queries stage_2/baseline/queries_all.json --index stage_2/improved/index --out stage_2/improved/contact_sheet.jpg --thumb-width 800 --columns 2
+```
+
+### Stage 2 Output Locations
+
+- Frozen baseline: `stage_2/baseline/` (`index/`, `answers.json`, `metrics.json`, `contact_sheet.jpg`, `ranked_evidence/`, `baseline_report.md`, `agent_log.md`)
+- Multi-crop improved: `stage_2/improved/` (`config.json`, `index/`, `answers.json`, `metrics.json`, `detailed_results.json`, `contact_sheet.jpg`, `ranked_evidence/`, `experiment_report.md`)
+- Combined Stage 2 log: [stage_2/agent_log.md](stage_2/agent_log.md)
+
+### Key Experimental Findings & Costs (`alpha = 0.5`)
+
+- **Mixed result (`8/13` → `9/13` visually correct)**: **`Q08` fixed** (`V4 @ 11.5s` → `V3 @ 26.5s`, silver drink dispensers near gym bleachers); zero visual regressions on `Q01`–`Q04` (`Q01` regresses to `V4 @ 45.0s` when `alpha <= 0.3`).
+- **`Q11` improved in rank, not top-1**: True window `V4 @ 27–35s` climbed from `#138 / 480` to `#49 / 480` at `alpha = 0.5` (`#3 / 480` at `alpha = 0.0`), while top-1 remained `V1 @ 57.5s`.
+- **Unchanged action/temporal misses**: `Q05` (negation/temporal order), `Q12` (reaching toward drinks), and `Q13` (getting up from chair) remain misses because static tiles lack motion and temporal reasoning.
+- **Measured costs vs frozen baseline**:
+
+| Metric | Baseline (`480` vecs) | Multi-Crop (`3,360` vecs) |
+|---|---:|---:|
+| Index size on disk | `1,075,379 B` (`1.03 MiB`) | `8,112,117 B` (`7.74 MiB`) |
+| Total indexing time | `77.745 s` | `162.232 s` |
+| Index load / avg warm query latency | `29.160 ms` / `30.065 ms` | `69.481 ms` / `42.310 ms` |
+| Peak GPU VRAM (indexing) | `613.6 MB` alloc *(search probe)* | `699.46 MB` peak alloc |
+
+See [stage_2/improved/experiment_report.md](stage_2/improved/experiment_report.md) for same-frame comparisons, the `alpha` sensitivity sweep, and visual verification details.
+
+### Stage 2 Tests
+
+```bash
+python -m pytest tests/test_multicrop.py -v
+```
 
 ## Key Limitations
 

@@ -1,0 +1,19 @@
+{
+  "experiment": "stage2_multicrop_tiled_clip",
+  "baseline_commit": "fac25d06a666ca9079495f053bf0bbb811dc3316",
+  "model_name": "openai/clip-vit-base-patch32",
+  "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "sample_interval_s": 0.5,
+  "dedup_threshold": 0.0,
+  "include_global": true,
+  "crop_cols": 3,
+  "crop_rows": 2,
+  "crop_overlap": 0.2,
+  "views_per_frame": 7,
+  "batch_size_index": 28,
+  "aggregation_formula": "score = alpha * global_similarity + (1 - alpha) * max_crop_similarity",
+  "primary_alpha": 0.5,
+  "sensitivity_alphas": [1.0, 0.7, 0.5, 0.3, 0.0],
+  "queries_file": "stage_2/baseline/queries_all.json",
+  "videos": ["V1", "V2", "V3", "V4"]
+}
