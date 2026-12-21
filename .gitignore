@@ -1,0 +1,17 @@
+@"
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+data/
+videos/
+*.mp4
+*.avi
+*.mov
+.ipynb_checkpoints/
+.pytest_cache/
+.DS_Store
+"@ | Set-Content .gitignore
