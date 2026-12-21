@@ -1,0 +1,12 @@
+# Stage 1 CLIP Semantic Video Retrieval dependencies
+# For GPU acceleration on Windows/Linux, install PyTorch from the CUDA wheel index first, e.g.:
+#   pip install torch --index-url https://download.pytorch.org/whl/cu126
+# CPU-only PyTorch also works automatically via CPU fallback.
+torch>=2.2.0
+transformers>=4.45.0,<6.0.0
+safetensors>=0.4.0
+huggingface_hub>=0.25.0
+opencv-python>=4.9.0
+numpy>=1.26.0
+pillow>=10.0.0
+pytest>=8.0.0

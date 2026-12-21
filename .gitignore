@@ -1,24 +1,35 @@
-@"
+# Python
 __pycache__/
 *.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual environments
 .venv/
 venv/
+env/
+
+# Environment variables and secrets
 .env
 .env.*
 !.env.example
+
+# Original video footage (never commit)
 data/
 videos/
 *.mp4
 *.avi
 *.mov
+*.mkv
+*.webm
+*.m4v
+
+# Tooling and OS files
 .ipynb_checkpoints/
 .pytest_cache/
+.mypy_cache/
+.ruff_cache/
 .DS_Store
-"@ | Set-Content .gitignore
-videos/
-*.mp4
-*.avi
-*.mov
-.env
-.venv/
-__pycache__/
+Thumbs.db
+*.log
