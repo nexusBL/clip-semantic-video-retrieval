@@ -2,6 +2,19 @@
 
 All notable changes after the initial Stage 1 assessment materials commit (`7ea5295`) are recorded here.
 
+## [Stage 4 Temporal Reasoning & Optimization] - 2026-12-22
+
+### Added
+- Isolated Stage 4 modules preserving all Stage 1–3 code/outputs and unchanged `aggregate_frame_scores`:
+  - `src/text_cache.py`: exact-prompt `TextEmbeddingCache` (single optimization targeting the `84.2%` baseline text-encoding bottleneck), with `clear()` and `stats()` disclosure.
+  - `src/temporal.py`: query-agnostic temporal clause parser (`before`, `after`, `followed_by`, disappearance clauses), trailing shared-scene propagation, same-video ordered event-pair verifier, coarse tile-order spatial check, and contrastive posture-transition verification (`min_posture_margin=0.005`).
+  - `src/stage4_retriever.py` & `stage4_main.py`: GPU-synchronized search and multi-pass benchmark CLI preserving the exact two-command contract and `FOUND`/`NOT_FOUND` schema.
+  - `tests/test_stage4.py`: 9 deterministic offline tests (including `Q23` shared-scene and bend-vs-stand regression tests).
+- Stage 4 baseline (`stage_4/baseline/`), improved (`stage_4/improved/`), [stage_4/stage4_report.md](stage_4/stage4_report.md), and [stage_4/agent_log.md](stage_4/agent_log.md).
+
+### Notes
+- Warm median latency (`cuda:0`, `1` warm-up + `3` timed passes, GPU-synced): `66.20 ms` (baseline) → `69.00 ms` (uncached) → **`10.93 ms` (cached, `6.06×` faster, `100%` timed-pass cache hits)**. `Q05`, `Q21`, `Q22`, and `Q24` succeed; `Q23` honestly returns `NOT_FOUND` due to `ViT-B/32` posture inversion in `V4`; `19/19` non-temporal `Q01`–`Q20` match Stage 3 bit-for-bit. All `29` automated tests pass.
+
 ## [Stage 3 Missing-Match Rejection] - 2026-12-22
 
 ### Added

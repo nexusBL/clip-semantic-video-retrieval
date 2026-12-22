@@ -1,0 +1,901 @@
+[
+  {
+    "id": "Q01",
+    "text": "Find the indoor waiting area with several rows of benches.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2996 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V1::1170",
+      "video_id": "V1",
+      "frame_idx": 1170,
+      "time_s": 39.0,
+      "score": 0.2766,
+      "global_score": 0.2881,
+      "max_crop_score": 0.265,
+      "best_crop_id": "r0c2",
+      "best_crop_box": [
+        1181,
+        0,
+        1920,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2766,
+      "global_score": 0.2881,
+      "max_crop_score": 0.265,
+      "crop_minus_global": -0.0231,
+      "margin_top1_top2": 0.0014,
+      "z_score_all_frames": 1.0507,
+      "focal_phrase": "indoor waiting area with several rows of benches",
+      "focal_max_sim": 0.2996,
+      "focal_minus_combined": 0.023
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q02",
+    "text": "Show a large white bus passing through the foreground of a parking lot.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2827 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V2::600",
+      "video_id": "V2",
+      "frame_idx": 600,
+      "time_s": 20.0,
+      "score": 0.2863,
+      "global_score": 0.2942,
+      "max_crop_score": 0.2784,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        480,
+        1329,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2863,
+      "global_score": 0.2942,
+      "max_crop_score": 0.2784,
+      "crop_minus_global": -0.0158,
+      "margin_top1_top2": 0.0023,
+      "z_score_all_frames": 2.8935,
+      "focal_phrase": "large white bus",
+      "focal_max_sim": 0.2827,
+      "focal_minus_combined": -0.0036
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q03",
+    "text": "Find someone riding a bicycle between parked cars.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.3146 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V2::1020",
+      "video_id": "V2",
+      "frame_idx": 1020,
+      "time_s": 34.0,
+      "score": 0.2991,
+      "global_score": 0.2862,
+      "max_crop_score": 0.312,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        480,
+        1329,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2991,
+      "global_score": 0.2862,
+      "max_crop_score": 0.312,
+      "crop_minus_global": 0.0258,
+      "margin_top1_top2": 0.0003,
+      "z_score_all_frames": 3.3418,
+      "focal_phrase": "a person riding a bicycle",
+      "focal_max_sim": 0.3146,
+      "focal_minus_combined": 0.0155
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q04",
+    "text": "Find a person seated on a pink or red bench near a window.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2482 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V1::1065",
+      "video_id": "V1",
+      "frame_idx": 1065,
+      "time_s": 35.5,
+      "score": 0.2687,
+      "global_score": 0.255,
+      "max_crop_score": 0.2824,
+      "best_crop_id": "r0c1",
+      "best_crop_box": [
+        590,
+        0,
+        1329,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2687,
+      "global_score": 0.255,
+      "max_crop_score": 0.2824,
+      "crop_minus_global": 0.0274,
+      "margin_top1_top2": 0.0002,
+      "z_score_all_frames": 1.8826,
+      "focal_phrase": "person",
+      "focal_max_sim": 0.2482,
+      "focal_minus_combined": -0.0205
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q05",
+    "text": "Show a pedestrian walking left across the foreground after the bus and bicycle are gone.",
+    "mode": "temporal",
+    "status": "FOUND",
+    "temporal_spec": {
+      "relation": "after",
+      "event_a": "the bus and bicycle",
+      "event_b": "a pedestrian walking left across the foreground",
+      "target": "b",
+      "event_a_is_absence": true,
+      "shared_scene": null
+    },
+    "temporal_pair": {
+      "video_id": "V2",
+      "time_s": 52.0,
+      "frame_idx": 1560,
+      "parent_frame_id": "V2::1560",
+      "score": 0.2477,
+      "event_a_time_s": 32.5,
+      "event_a_score": 0.2465,
+      "event_b_time_s": 52.0,
+      "event_b_score": 0.2488,
+      "order_gap_s": 19.5,
+      "relation": "after",
+      "target_event": "b",
+      "event_a_is_absence": true
+    },
+    "posture_check": null,
+    "directional_note": "Order verified across timestamps; walking direction cannot be confirmed from static CLIP frames alone."
+  },
+  {
+    "id": "Q06",
+    "text": "Find a camouflage-pattern backpack resting on a black bench.",
+    "mode": "single_frame",
+    "status": "NOT_FOUND",
+    "accepted": false,
+    "reason": "focal_max_sim 0.2293 < 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V1::1680",
+      "video_id": "V1",
+      "frame_idx": 1680,
+      "time_s": 56.0,
+      "score": 0.2447,
+      "global_score": 0.2202,
+      "max_crop_score": 0.2692,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        480,
+        1329,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2447,
+      "global_score": 0.2202,
+      "max_crop_score": 0.2692,
+      "crop_minus_global": 0.049,
+      "margin_top1_top2": 0.0001,
+      "z_score_all_frames": 2.067,
+      "focal_phrase": "camouflage-pattern backpack",
+      "focal_max_sim": 0.2293,
+      "focal_minus_combined": -0.0154
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q07",
+    "text": "Show a small red fire hydrant on grass at the edge of a parking lot.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2751 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V2::1470",
+      "video_id": "V2",
+      "frame_idx": 1470,
+      "time_s": 49.0,
+      "score": 0.2399,
+      "global_score": 0.234,
+      "max_crop_score": 0.2458,
+      "best_crop_id": "r1c2",
+      "best_crop_box": [
+        1181,
+        480,
+        1920,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2399,
+      "global_score": 0.234,
+      "max_crop_score": 0.2458,
+      "crop_minus_global": 0.0118,
+      "margin_top1_top2": 0.0002,
+      "z_score_all_frames": 1.9501,
+      "focal_phrase": "small red fire hydrant",
+      "focal_max_sim": 0.2751,
+      "focal_minus_combined": 0.0352
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q08",
+    "text": "Find the silver drink dispensers on a table near the gym bleachers.",
+    "mode": "single_frame",
+    "status": "NOT_FOUND",
+    "accepted": false,
+    "reason": "focal_max_sim 0.1990 < 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V3::795",
+      "video_id": "V3",
+      "frame_idx": 795,
+      "time_s": 26.5,
+      "score": 0.2727,
+      "global_score": 0.2459,
+      "max_crop_score": 0.2995,
+      "best_crop_id": "r1c0",
+      "best_crop_box": [
+        0,
+        480,
+        739,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2727,
+      "global_score": 0.2459,
+      "max_crop_score": 0.2995,
+      "crop_minus_global": 0.0536,
+      "margin_top1_top2": 0.0,
+      "z_score_all_frames": 1.4543,
+      "focal_phrase": "silver drink dispensers",
+      "focal_max_sim": 0.199,
+      "focal_minus_combined": -0.0737
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q09",
+    "text": "Find the orange snack packets on a folding table near lockers.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2460 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V4::525",
+      "video_id": "V4",
+      "frame_idx": 525,
+      "time_s": 17.5,
+      "score": 0.2868,
+      "global_score": 0.281,
+      "max_crop_score": 0.2926,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        476,
+        1329,
+        1072
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2868,
+      "global_score": 0.281,
+      "max_crop_score": 0.2926,
+      "crop_minus_global": 0.0116,
+      "margin_top1_top2": 0.0003,
+      "z_score_all_frames": 1.968,
+      "focal_phrase": "orange snack packets",
+      "focal_max_sim": 0.246,
+      "focal_minus_combined": -0.0409
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q10",
+    "text": "Show a person in a red top standing on the wooden gym floor to the left of the entire block of chairs.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2367 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V3::30",
+      "video_id": "V3",
+      "frame_idx": 30,
+      "time_s": 1.0,
+      "score": 0.3112,
+      "global_score": 0.3038,
+      "max_crop_score": 0.3185,
+      "best_crop_id": "r0c2",
+      "best_crop_box": [
+        1181,
+        0,
+        1920,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.3112,
+      "global_score": 0.3038,
+      "max_crop_score": 0.3185,
+      "crop_minus_global": 0.0147,
+      "margin_top1_top2": 0.0001,
+      "z_score_all_frames": 1.5323,
+      "focal_phrase": "person",
+      "focal_max_sim": 0.2367,
+      "focal_minus_combined": -0.0745
+    },
+    "spatial_check": {
+      "status": "ambiguous_same_tile",
+      "direction": "left",
+      "subject_phrase": "a person in a red top standing on the wooden gym floor",
+      "reference_phrase": "entire block of chairs",
+      "subject_tile": "r1c2",
+      "subject_x_center": 1550.5,
+      "subject_tile_score": 0.3017,
+      "reference_tile": "r0c2",
+      "reference_x_center": 1550.5,
+      "reference_tile_score": 0.2752
+    }
+  },
+  {
+    "id": "Q11",
+    "text": "Find a person in a black jacket, green shoes and a high bun bending over a bag on the floor.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2460 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V1::1725",
+      "video_id": "V1",
+      "frame_idx": 1725,
+      "time_s": 57.5,
+      "score": 0.2809,
+      "global_score": 0.275,
+      "max_crop_score": 0.2868,
+      "best_crop_id": "r0c1",
+      "best_crop_box": [
+        590,
+        0,
+        1329,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2809,
+      "global_score": 0.275,
+      "max_crop_score": 0.2868,
+      "crop_minus_global": 0.0118,
+      "margin_top1_top2": 0.0025,
+      "z_score_all_frames": 1.4095,
+      "focal_phrase": "person",
+      "focal_max_sim": 0.246,
+      "focal_minus_combined": -0.0349
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q12",
+    "text": "Find someone in light blue reaching toward the drinks on the table next to the gym bleachers.",
+    "mode": "single_frame",
+    "status": "NOT_FOUND",
+    "accepted": false,
+    "reason": "focal_max_sim 0.2290 < 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V3::240",
+      "video_id": "V3",
+      "frame_idx": 240,
+      "time_s": 8.0,
+      "score": 0.2992,
+      "global_score": 0.2821,
+      "max_crop_score": 0.3163,
+      "best_crop_id": "r1c0",
+      "best_crop_box": [
+        0,
+        480,
+        739,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2992,
+      "global_score": 0.2821,
+      "max_crop_score": 0.3163,
+      "crop_minus_global": 0.0342,
+      "margin_top1_top2": 0.0002,
+      "z_score_all_frames": 1.7506,
+      "focal_phrase": "someone",
+      "focal_max_sim": 0.229,
+      "focal_minus_combined": -0.0703
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q13",
+    "text": "Find a person in a blue shirt getting up from the chair behind the snack table.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2408 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V4::1170",
+      "video_id": "V4",
+      "frame_idx": 1170,
+      "time_s": 39.0,
+      "score": 0.2944,
+      "global_score": 0.284,
+      "max_crop_score": 0.3048,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        476,
+        1329,
+        1072
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2944,
+      "global_score": 0.284,
+      "max_crop_score": 0.3048,
+      "crop_minus_global": 0.0208,
+      "margin_top1_top2": 0.0,
+      "z_score_all_frames": 1.7219,
+      "focal_phrase": "person",
+      "focal_max_sim": 0.2408,
+      "focal_minus_combined": -0.0536
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q14",
+    "text": "Show a cyclist riding across the wooden floor of the gym.",
+    "mode": "single_frame",
+    "status": "NOT_FOUND",
+    "accepted": false,
+    "reason": "focal_max_sim 0.2307 < 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V3::1290",
+      "video_id": "V3",
+      "frame_idx": 1290,
+      "time_s": 43.0,
+      "score": 0.2923,
+      "global_score": 0.2743,
+      "max_crop_score": 0.3103,
+      "best_crop_id": "r1c2",
+      "best_crop_box": [
+        1181,
+        480,
+        1920,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2923,
+      "global_score": 0.2743,
+      "max_crop_score": 0.3103,
+      "crop_minus_global": 0.036,
+      "margin_top1_top2": 0.0037,
+      "z_score_all_frames": 1.7538,
+      "focal_phrase": "a cyclist on a bicycle",
+      "focal_max_sim": 0.2307,
+      "focal_minus_combined": -0.0616
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q15",
+    "text": "Show the small freestanding sign on a slim black pole beside the pale wall in the waiting room.",
+    "mode": "single_frame",
+    "status": "NOT_FOUND",
+    "accepted": false,
+    "reason": "focal_max_sim 0.2232 < 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V4::810",
+      "video_id": "V4",
+      "frame_idx": 810,
+      "time_s": 27.0,
+      "score": 0.2591,
+      "global_score": 0.2502,
+      "max_crop_score": 0.268,
+      "best_crop_id": "r0c0",
+      "best_crop_box": [
+        0,
+        0,
+        739,
+        596
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2591,
+      "global_score": 0.2502,
+      "max_crop_score": 0.268,
+      "crop_minus_global": 0.0178,
+      "margin_top1_top2": 0.0006,
+      "z_score_all_frames": 1.49,
+      "focal_phrase": "small freestanding sign",
+      "focal_max_sim": 0.2232,
+      "focal_minus_combined": -0.0359
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q16",
+    "text": "Find a bright yellow school bus driving past the parked cars.",
+    "mode": "single_frame",
+    "status": "NOT_FOUND",
+    "accepted": false,
+    "reason": "focal_max_sim 0.2346 < 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V2::1275",
+      "video_id": "V2",
+      "frame_idx": 1275,
+      "time_s": 42.5,
+      "score": 0.2644,
+      "global_score": 0.2731,
+      "max_crop_score": 0.2556,
+      "best_crop_id": "r0c2",
+      "best_crop_box": [
+        1181,
+        0,
+        1920,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2644,
+      "global_score": 0.2731,
+      "max_crop_score": 0.2556,
+      "crop_minus_global": -0.0175,
+      "margin_top1_top2": 0.0009,
+      "z_score_all_frames": 1.9321,
+      "focal_phrase": "bright yellow school bus",
+      "focal_max_sim": 0.2346,
+      "focal_minus_combined": -0.0298
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q17",
+    "text": "Show a light-colored handbag on a black bench beside a seated person wearing a light top.",
+    "mode": "single_frame",
+    "status": "NOT_FOUND",
+    "accepted": false,
+    "reason": "focal_max_sim 0.2224 < 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V1::255",
+      "video_id": "V1",
+      "frame_idx": 255,
+      "time_s": 8.5,
+      "score": 0.2674,
+      "global_score": 0.2544,
+      "max_crop_score": 0.2804,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        480,
+        1329,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2674,
+      "global_score": 0.2544,
+      "max_crop_score": 0.2804,
+      "crop_minus_global": 0.026,
+      "margin_top1_top2": 0.0005,
+      "z_score_all_frames": 1.7998,
+      "focal_phrase": "light-colored handbag",
+      "focal_max_sim": 0.2224,
+      "focal_minus_combined": -0.045
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q18",
+    "text": "Find a person in the locker-lined hallway wearing a bright yellow motorcycle helmet.",
+    "mode": "single_frame",
+    "status": "NOT_FOUND",
+    "accepted": false,
+    "reason": "focal_max_sim 0.2086 < 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V4::1440",
+      "video_id": "V4",
+      "frame_idx": 1440,
+      "time_s": 48.0,
+      "score": 0.3008,
+      "global_score": 0.296,
+      "max_crop_score": 0.3056,
+      "best_crop_id": "r1c2",
+      "best_crop_box": [
+        1181,
+        476,
+        1920,
+        1072
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.3008,
+      "global_score": 0.296,
+      "max_crop_score": 0.3056,
+      "crop_minus_global": 0.0096,
+      "margin_top1_top2": 0.0001,
+      "z_score_all_frames": 1.9805,
+      "focal_phrase": "bright yellow motorcycle helmet",
+      "focal_max_sim": 0.2086,
+      "focal_minus_combined": -0.0922
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q19",
+    "text": "Show an exchange across the snack table as the customer in dark sunglasses reaches toward the seller.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2921 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V4::1530",
+      "video_id": "V4",
+      "frame_idx": 1530,
+      "time_s": 51.0,
+      "score": 0.2581,
+      "global_score": 0.2344,
+      "max_crop_score": 0.2817,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        476,
+        1329,
+        1072
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2581,
+      "global_score": 0.2344,
+      "max_crop_score": 0.2817,
+      "crop_minus_global": 0.0473,
+      "margin_top1_top2": 0.0006,
+      "z_score_all_frames": 1.6303,
+      "focal_phrase": "exchange across the snack table",
+      "focal_max_sim": 0.2921,
+      "focal_minus_combined": 0.034
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q20",
+    "text": "Find a red bicycle parked beside the pink bench in the waiting room.",
+    "mode": "single_frame",
+    "status": "NOT_FOUND",
+    "accepted": false,
+    "reason": "focal_max_sim 0.2167 < 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V1::15",
+      "video_id": "V1",
+      "frame_idx": 15,
+      "time_s": 0.5,
+      "score": 0.2435,
+      "global_score": 0.2243,
+      "max_crop_score": 0.2628,
+      "best_crop_id": "r0c1",
+      "best_crop_box": [
+        590,
+        0,
+        1329,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2435,
+      "global_score": 0.2243,
+      "max_crop_score": 0.2628,
+      "crop_minus_global": 0.0385,
+      "margin_top1_top2": 0.0014,
+      "z_score_all_frames": 2.1477,
+      "focal_phrase": "red bicycle",
+      "focal_max_sim": 0.2167,
+      "focal_minus_combined": -0.0268
+    },
+    "spatial_check": null
+  },
+  {
+    "id": "Q21",
+    "text": "Find a pedestrian wearing dark clothes, visible to the left of the red SUV on the same driveway.",
+    "mode": "single_frame",
+    "status": "FOUND",
+    "accepted": true,
+    "reason": "focal_max_sim 0.2914 >= 0.2350",
+    "top1_candidate": {
+      "parent_frame_id": "V2::1695",
+      "video_id": "V2",
+      "frame_idx": 1695,
+      "time_s": 56.5,
+      "score": 0.2941,
+      "global_score": 0.285,
+      "max_crop_score": 0.3031,
+      "best_crop_id": "r1c0",
+      "best_crop_box": [
+        0,
+        480,
+        739,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "signals": {
+      "combined_score": 0.2941,
+      "global_score": 0.285,
+      "max_crop_score": 0.3031,
+      "crop_minus_global": 0.0181,
+      "margin_top1_top2": 0.0005,
+      "z_score_all_frames": 2.3742,
+      "focal_phrase": "pedestrian wearing dark clothes, visible to the left of the red suv",
+      "focal_max_sim": 0.2914,
+      "focal_minus_combined": -0.0026
+    },
+    "spatial_check": {
+      "status": "verified",
+      "direction": "left",
+      "subject_phrase": "a pedestrian wearing dark clothes",
+      "reference_phrase": "red SUV",
+      "subject_tile": "r1c0",
+      "subject_x_center": 369.5,
+      "subject_tile_score": 0.2489,
+      "reference_tile": "r1c2",
+      "reference_x_center": 1550.5,
+      "reference_tile_score": 0.3189
+    }
+  },
+  {
+    "id": "Q22",
+    "text": "Show the bus crossing in front of the orange lift, before the cyclist appears.",
+    "mode": "temporal",
+    "status": "FOUND",
+    "temporal_spec": {
+      "relation": "before",
+      "event_a": "the bus crossing in front of the orange lift",
+      "event_b": "the cyclist appears",
+      "target": "a",
+      "event_a_is_absence": false,
+      "shared_scene": null
+    },
+    "temporal_pair": {
+      "video_id": "V2",
+      "time_s": 20.0,
+      "frame_idx": 600,
+      "parent_frame_id": "V2::600",
+      "score": 0.2752,
+      "event_a_time_s": 20.0,
+      "event_a_score": 0.2672,
+      "event_b_time_s": 32.5,
+      "event_b_score": 0.2833,
+      "order_gap_s": 12.5,
+      "relation": "before",
+      "target_event": "a",
+      "event_a_is_absence": false
+    },
+    "posture_check": null,
+    "directional_note": null
+  },
+  {
+    "id": "Q23",
+    "text": "After bending down over a black bag, show the customer upright again with the bag on their shoulder at the snack table.",
+    "mode": "temporal",
+    "status": "NOT_FOUND",
+    "temporal_spec": {
+      "relation": "after",
+      "event_a": "bending down over a black bag at the snack table",
+      "event_b": "the customer upright again with the bag on their shoulder at the snack table",
+      "target": "b",
+      "event_a_is_absence": false,
+      "shared_scene": "at the snack table"
+    },
+    "rejected_temporal_pair": {
+      "video_id": "V4",
+      "time_s": 20.5,
+      "frame_idx": 615,
+      "parent_frame_id": "V4::615",
+      "score": 0.2569,
+      "event_a_time_s": 17.5,
+      "event_a_score": 0.265,
+      "event_b_time_s": 20.5,
+      "event_b_score": 0.2489,
+      "order_gap_s": 3.0,
+      "relation": "after",
+      "target_event": "b",
+      "event_a_is_absence": false
+    },
+    "posture_check": {
+      "verified": false,
+      "margin_at_a": -0.0054,
+      "margin_at_b": 0.0104,
+      "a_scores": {
+        "posture_a": 0.2464,
+        "posture_b": 0.2518
+      },
+      "b_scores": {
+        "posture_a": 0.2372,
+        "posture_b": 0.2476
+      },
+      "min_posture_margin": 0.005
+    },
+    "reason": "posture transition not supported by visual features"
+  },
+  {
+    "id": "Q24",
+    "text": "Show the dark-clothed person walking left across the open gym floor toward the drinks table after someone in light blue has arrived there.",
+    "mode": "temporal",
+    "status": "FOUND",
+    "temporal_spec": {
+      "relation": "after",
+      "event_a": "someone in light blue has arrived there",
+      "event_b": "the dark-clothed person walking left across the open gym floor toward the drinks table",
+      "target": "b",
+      "event_a_is_absence": false,
+      "shared_scene": null
+    },
+    "temporal_pair": {
+      "video_id": "V3",
+      "time_s": 53.5,
+      "frame_idx": 1605,
+      "parent_frame_id": "V3::1605",
+      "score": 0.2813,
+      "event_a_time_s": 50.0,
+      "event_a_score": 0.247,
+      "event_b_time_s": 53.5,
+      "event_b_score": 0.3156,
+      "order_gap_s": 3.5,
+      "relation": "after",
+      "target_event": "b",
+      "event_a_is_absence": false
+    },
+    "posture_check": null,
+    "directional_note": "Order verified across timestamps; walking direction cannot be confirmed from static CLIP frames alone."
+  }
+]

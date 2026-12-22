@@ -1,0 +1,448 @@
+{
+  "pipeline": "stage4_temporal_and_text_cache",
+  "index_dir": "stage_2\\improved\\index",
+  "model_name": "openai/clip-vit-base-patch32",
+  "device": "cuda:0 (NVIDIA GeForce RTX 3050 Laptop GPU)",
+  "cuda_synchronized": true,
+  "alpha": 0.5,
+  "rejection_config": {
+    "mode": "focal_object",
+    "focal_threshold": 0.235,
+    "combined_threshold": 0.265,
+    "prompt_template": "a photo of {phrase}"
+  },
+  "temporal_config": {
+    "min_gap_s": 1.0,
+    "min_event_score": 0.21
+  },
+  "caching_disclosure": {
+    "model_weights_disk_cache": "Hugging Face local cache (local_files_only=True fallback)",
+    "query_text_embedding_cache_enabled": true,
+    "cached_prompt_types": [
+      "full query text",
+      "focal object verification prompt",
+      "temporal event sub-clause prompts",
+      "spatial subject/reference prompts"
+    ],
+    "image_embedding_cache": "index embeddings loaded in RAM once",
+    "aggregation_algorithm": "unchanged src.multicrop.aggregate_frame_scores (non-vectorized)",
+    "after_warmup_cache_stats": {
+      "enabled": true,
+      "entries": 51,
+      "hits": 3,
+      "misses": 51,
+      "total_lookups": 54,
+      "hit_rate": 0.0556
+    },
+    "after_timed_passes_cache_stats": {
+      "enabled": true,
+      "entries": 51,
+      "hits": 165,
+      "misses": 51,
+      "total_lookups": 216,
+      "hit_rate": 0.7639
+    }
+  },
+  "num_parent_frames": 480,
+  "num_embeddings_searched": 3360,
+  "cold_start": {
+    "index_load_ms": 33.917,
+    "model_load_ms": 15425.449,
+    "cold_total_ms": 23075.605
+  },
+  "num_queries": 24,
+  "num_found": 14,
+  "num_not_found": 10,
+  "warmup_passes": 1,
+  "timed_passes": 3,
+  "total_timed_query_samples": 72,
+  "warm_latency_ms": {
+    "mean": 15.365,
+    "median": 10.927,
+    "p95": 35.251,
+    "min": 9.053,
+    "max": 80.319,
+    "avg_pass_total_ms": 368.771
+  },
+  "peak_gpu_allocated_mb": 614.88,
+  "passes": [
+    {
+      "pass": 1,
+      "queries": [
+        {
+          "id": "Q01",
+          "status": "FOUND",
+          "latency_ms": 10.042
+        },
+        {
+          "id": "Q02",
+          "status": "FOUND",
+          "latency_ms": 9.716
+        },
+        {
+          "id": "Q03",
+          "status": "FOUND",
+          "latency_ms": 10.992
+        },
+        {
+          "id": "Q04",
+          "status": "FOUND",
+          "latency_ms": 10.204
+        },
+        {
+          "id": "Q05",
+          "status": "FOUND",
+          "latency_ms": 21.422
+        },
+        {
+          "id": "Q06",
+          "status": "NOT_FOUND",
+          "latency_ms": 10.41
+        },
+        {
+          "id": "Q07",
+          "status": "FOUND",
+          "latency_ms": 10.457
+        },
+        {
+          "id": "Q08",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.32
+        },
+        {
+          "id": "Q09",
+          "status": "FOUND",
+          "latency_ms": 9.375
+        },
+        {
+          "id": "Q10",
+          "status": "FOUND",
+          "latency_ms": 10.478
+        },
+        {
+          "id": "Q11",
+          "status": "FOUND",
+          "latency_ms": 17.275
+        },
+        {
+          "id": "Q12",
+          "status": "NOT_FOUND",
+          "latency_ms": 12.6
+        },
+        {
+          "id": "Q13",
+          "status": "FOUND",
+          "latency_ms": 14.697
+        },
+        {
+          "id": "Q14",
+          "status": "NOT_FOUND",
+          "latency_ms": 16.346
+        },
+        {
+          "id": "Q15",
+          "status": "NOT_FOUND",
+          "latency_ms": 20.762
+        },
+        {
+          "id": "Q16",
+          "status": "NOT_FOUND",
+          "latency_ms": 11.213
+        },
+        {
+          "id": "Q17",
+          "status": "NOT_FOUND",
+          "latency_ms": 14.023
+        },
+        {
+          "id": "Q18",
+          "status": "NOT_FOUND",
+          "latency_ms": 12.801
+        },
+        {
+          "id": "Q19",
+          "status": "FOUND",
+          "latency_ms": 10.036
+        },
+        {
+          "id": "Q20",
+          "status": "NOT_FOUND",
+          "latency_ms": 13.026
+        },
+        {
+          "id": "Q21",
+          "status": "FOUND",
+          "latency_ms": 9.862
+        },
+        {
+          "id": "Q22",
+          "status": "FOUND",
+          "latency_ms": 23.785
+        },
+        {
+          "id": "Q23",
+          "status": "NOT_FOUND",
+          "latency_ms": 66.104
+        },
+        {
+          "id": "Q24",
+          "status": "FOUND",
+          "latency_ms": 34.178
+        }
+      ],
+      "pass_total_ms": 389.124
+    },
+    {
+      "pass": 2,
+      "queries": [
+        {
+          "id": "Q01",
+          "status": "FOUND",
+          "latency_ms": 14.868
+        },
+        {
+          "id": "Q02",
+          "status": "FOUND",
+          "latency_ms": 10.08
+        },
+        {
+          "id": "Q03",
+          "status": "FOUND",
+          "latency_ms": 12.246
+        },
+        {
+          "id": "Q04",
+          "status": "FOUND",
+          "latency_ms": 13.28
+        },
+        {
+          "id": "Q05",
+          "status": "FOUND",
+          "latency_ms": 24.079
+        },
+        {
+          "id": "Q06",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.613
+        },
+        {
+          "id": "Q07",
+          "status": "FOUND",
+          "latency_ms": 9.921
+        },
+        {
+          "id": "Q08",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.371
+        },
+        {
+          "id": "Q09",
+          "status": "FOUND",
+          "latency_ms": 10.994
+        },
+        {
+          "id": "Q10",
+          "status": "FOUND",
+          "latency_ms": 10.544
+        },
+        {
+          "id": "Q11",
+          "status": "FOUND",
+          "latency_ms": 9.239
+        },
+        {
+          "id": "Q12",
+          "status": "NOT_FOUND",
+          "latency_ms": 13.132
+        },
+        {
+          "id": "Q13",
+          "status": "FOUND",
+          "latency_ms": 10.59
+        },
+        {
+          "id": "Q14",
+          "status": "NOT_FOUND",
+          "latency_ms": 12.575
+        },
+        {
+          "id": "Q15",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.554
+        },
+        {
+          "id": "Q16",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.507
+        },
+        {
+          "id": "Q17",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.576
+        },
+        {
+          "id": "Q18",
+          "status": "NOT_FOUND",
+          "latency_ms": 12.497
+        },
+        {
+          "id": "Q19",
+          "status": "FOUND",
+          "latency_ms": 9.608
+        },
+        {
+          "id": "Q20",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.61
+        },
+        {
+          "id": "Q21",
+          "status": "FOUND",
+          "latency_ms": 12.702
+        },
+        {
+          "id": "Q22",
+          "status": "FOUND",
+          "latency_ms": 19.374
+        },
+        {
+          "id": "Q23",
+          "status": "NOT_FOUND",
+          "latency_ms": 58.987
+        },
+        {
+          "id": "Q24",
+          "status": "FOUND",
+          "latency_ms": 21.521
+        }
+      ],
+      "pass_total_ms": 343.468
+    },
+    {
+      "pass": 3,
+      "queries": [
+        {
+          "id": "Q01",
+          "status": "FOUND",
+          "latency_ms": 9.681
+        },
+        {
+          "id": "Q02",
+          "status": "FOUND",
+          "latency_ms": 9.479
+        },
+        {
+          "id": "Q03",
+          "status": "FOUND",
+          "latency_ms": 9.62
+        },
+        {
+          "id": "Q04",
+          "status": "FOUND",
+          "latency_ms": 9.833
+        },
+        {
+          "id": "Q05",
+          "status": "FOUND",
+          "latency_ms": 21.159
+        },
+        {
+          "id": "Q06",
+          "status": "NOT_FOUND",
+          "latency_ms": 11.655
+        },
+        {
+          "id": "Q07",
+          "status": "FOUND",
+          "latency_ms": 9.895
+        },
+        {
+          "id": "Q08",
+          "status": "NOT_FOUND",
+          "latency_ms": 11.664
+        },
+        {
+          "id": "Q09",
+          "status": "FOUND",
+          "latency_ms": 9.435
+        },
+        {
+          "id": "Q10",
+          "status": "FOUND",
+          "latency_ms": 9.746
+        },
+        {
+          "id": "Q11",
+          "status": "FOUND",
+          "latency_ms": 10.164
+        },
+        {
+          "id": "Q12",
+          "status": "NOT_FOUND",
+          "latency_ms": 10.861
+        },
+        {
+          "id": "Q13",
+          "status": "FOUND",
+          "latency_ms": 10.08
+        },
+        {
+          "id": "Q14",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.39
+        },
+        {
+          "id": "Q15",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.177
+        },
+        {
+          "id": "Q16",
+          "status": "NOT_FOUND",
+          "latency_ms": 9.053
+        },
+        {
+          "id": "Q17",
+          "status": "NOT_FOUND",
+          "latency_ms": 13.513
+        },
+        {
+          "id": "Q18",
+          "status": "NOT_FOUND",
+          "latency_ms": 11.688
+        },
+        {
+          "id": "Q19",
+          "status": "FOUND",
+          "latency_ms": 9.87
+        },
+        {
+          "id": "Q20",
+          "status": "NOT_FOUND",
+          "latency_ms": 11.644
+        },
+        {
+          "id": "Q21",
+          "status": "FOUND",
+          "latency_ms": 13.836
+        },
+        {
+          "id": "Q22",
+          "status": "FOUND",
+          "latency_ms": 25.397
+        },
+        {
+          "id": "Q23",
+          "status": "NOT_FOUND",
+          "latency_ms": 80.319
+        },
+        {
+          "id": "Q24",
+          "status": "FOUND",
+          "latency_ms": 36.563
+        }
+      ],
+      "pass_total_ms": 373.722
+    }
+  ]
+}

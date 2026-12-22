@@ -8,7 +8,7 @@ A reproducible Stage 1 semantic video retrieval baseline built with PyTorch, Hug
 - Stage 1: Baseline semantic retrieval — Completed
 - Stage 2: Multi-crop tiled CLIP retrieval & evaluation — Completed (mixed result; see below)
 - Stage 3: Missing-match rejection (`Q01`–`Q20`) — Completed (`4/4` negatives rejected, `8/11` visually correct hits retained; see below)
-- Stage 4: Pending
+- Stage 4: Temporal reasoning & repeated-search optimization (`Q01`–`Q24`) — Completed (`6.06×` warm median speedup via text cache; see below)
 
 ## Architecture
 
@@ -263,7 +263,7 @@ python stage3_main.py search --index stage_2/improved/index --queries stage_3/ba
 # Visualize FOUND (green) and NOT_FOUND (red) decisions
 python stage3_main.py visualize --videos videos --details stage_3/improved/details.json --out stage_3/improved/contact_sheet.jpg --thumb-width 800 --columns 2
 
-# Run all 20 automated tests (Stage 1 + Stage 2 + Stage 3)
+# Run all 29 automated tests (Stages 1–4)
 python -m pytest -v
 ```
 
@@ -272,6 +272,25 @@ python -m pytest -v
   - Genuine queries retained: **`10 / 16`** (**`8 / 11`** visually correct baseline hits; lost small objects `Q06`, `Q08`, `Q17`).
   - Cost: `0 B` extra index storage, `0 MB` extra GPU VRAM, `+24.01 ms` avg warm query latency (`48.40 → 72.41 ms`).
 - See [stage_3/stage3_report.md](stage_3/stage3_report.md) and [stage_3/agent_log.md](stage_3/agent_log.md).
+
+## Stage 4 — Temporal Reasoning & Repeated-Search Optimization (`Q01`–`Q24`)
+
+Stage 4 adds four temporal/spatial queries (`Q21`–`Q24`, combined in `stage_4/all_public.json`) and one measured repeated-search optimization (**exact-prompt `TextEmbeddingCache`**) in isolated modules (`src/text_cache.py`, `src/temporal.py`, `src/stage4_retriever.py`, `stage4_main.py`) without modifying Stage 1–3 code or outputs or `src.multicrop.aggregate_frame_scores`.
+
+```bash
+# Search with temporal ordering, posture/spatial checks, and text-embedding cache (default ON)
+python stage4_main.py search --index stage_2/improved/index --queries stage_4/all_public.json --out stage_4/improved/answers.json --warmup-passes 1 --timed-passes 3 --metrics-out stage_4/improved/metrics.json --details-out stage_4/improved/detailed_results.json
+
+# Disable cache for uncached comparison
+python stage4_main.py search --index stage_2/improved/index --queries stage_4/all_public.json --out stage_4/improved/answers_uncached.json --disable-cache --warmup-passes 1 --timed-passes 3
+```
+
+- **Benchmark (`cuda:0`, `480` frames / `3,360` views, `7.74 MiB`, GPU-synced, `1` warm-up + `3` timed passes)**:
+  - Baseline (Stage 3): `66.20 ms` median, `78.83 ms` p95 (`16,345.8 ms` cold start).
+  - Stage 4 uncached: `69.00 ms` median, `112.11 ms` p95.
+  - Stage 4 cached: **`10.93 ms` median** (**`6.06×` faster vs baseline**), **`35.25 ms` p95** (`165/216` cumulative hits; `100%` during timed passes).
+- **Key retrieval results (`14 FOUND`, `10 NOT_FOUND`)**: `Q05` (`V2 @ 52.0s`), `Q21` (`V2 @ 56.5s`, `SPATIAL=verified`), `Q22` (`V2 @ 20.0s`), and `Q24` (`V3 @ 53.5s`, order verified; walking direction caveat disclosed) succeed; `Q23` honestly returns `NOT_FOUND` because `ViT-B/32` cannot distinguish bending from standing in `V4`.
+- See [stage_4/stage4_report.md](stage_4/stage4_report.md), [stage_4/agent_log.md](stage_4/agent_log.md), and [stage_4/improved/visual_inspection.md](stage_4/improved/visual_inspection.md).
 
 ## Key Limitations
 
