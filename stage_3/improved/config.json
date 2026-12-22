@@ -1,0 +1,18 @@
+{
+  "experiment": "stage3_focal_object_rejection",
+  "base_commit": "0081d6742a527db7a5f355371a33930f9661048a",
+  "index_dir": "stage_2/improved/index",
+  "model_name": "openai/clip-vit-base-patch32",
+  "model_revision": "3d74acf9a28c67741b2f4f2ea7635f0aaf6f0268",
+  "alpha": 0.5,
+  "rejection_mode": "focal_object",
+  "focal_threshold": 0.235,
+  "prompt_template": "a photo of {phrase}",
+  "calibration_queries": ["Q02", "Q03", "Q06", "Q14", "Q16", "Q17"],
+  "calibration_positives": ["Q02", "Q03", "Q06", "Q17"],
+  "calibration_negatives": ["Q14", "Q16"],
+  "held_out_queries": ["Q01", "Q04", "Q05", "Q07", "Q08", "Q09", "Q10", "Q11", "Q12", "Q13", "Q15", "Q18", "Q19", "Q20"],
+  "held_out_negatives": ["Q18", "Q20"],
+  "calibration_rule": "threshold = ceil(max(focal_max_sim on calibration negatives), 0.005) = ceil(0.2346, 0.005) = 0.235",
+  "queries_file": "stage_3/baseline/queries_all.json"
+}

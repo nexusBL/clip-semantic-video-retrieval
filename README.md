@@ -7,7 +7,7 @@ A reproducible Stage 1 semantic video retrieval baseline built with PyTorch, Hug
 - Stage 0: Research — Completed
 - Stage 1: Baseline semantic retrieval — Completed
 - Stage 2: Multi-crop tiled CLIP retrieval & evaluation — Completed (mixed result; see below)
-- Stage 3: Pending
+- Stage 3: Missing-match rejection (`Q01`–`Q20`) — Completed (`4/4` negatives rejected, `8/11` visually correct hits retained; see below)
 - Stage 4: Pending
 
 ## Architecture
@@ -251,6 +251,27 @@ See [stage_2/improved/experiment_report.md](stage_2/improved/experiment_report.m
 ```bash
 python -m pytest tests/test_multicrop.py -v
 ```
+
+## Stage 3 — Missing-Match Rejection (`Q01`–`Q20`)
+
+Stage 3 adds seven new queries (`Q14`–`Q20`), four of which describe absent or wrong-attribute targets (`Q14`, `Q16`, `Q18`, `Q20`). Because raw CLIP similarity fails to separate hard distractors (e.g., `Q18` scores `0.3008`), `src/rejection.py` and `stage3_main.py` add a separate **focal-object verification gate** on top of the existing `stage_2/improved/index/` embeddings without modifying Stage 1 or Stage 2 code.
+
+```bash
+# Search with configurable rejection (outputs exact {"id": "...", "status": "NOT_FOUND"} on rejection)
+python stage3_main.py search --index stage_2/improved/index --queries stage_3/baseline/queries_all.json --out stage_3/improved/answers.json --alpha 0.5 --rejection-mode focal_object --focal-threshold 0.235 --metrics-out stage_3/improved/metrics.json --details-out stage_3/improved/details.json
+
+# Visualize FOUND (green) and NOT_FOUND (red) decisions
+python stage3_main.py visualize --videos videos --details stage_3/improved/details.json --out stage_3/improved/contact_sheet.jpg --thumb-width 800 --columns 2
+
+# Run all 20 automated tests (Stage 1 + Stage 2 + Stage 3)
+python -m pytest -v
+```
+
+- **Key results (`tau = 0.235`, calibrated strictly on `{Q02, Q03, Q06, Q14, Q16, Q17}`)**:
+  - False positives rejected: **`4 / 4`** (`2/2` calibration + `2/2` held-out including `Q18` at `0.3008` and `Q20`).
+  - Genuine queries retained: **`10 / 16`** (**`8 / 11`** visually correct baseline hits; lost small objects `Q06`, `Q08`, `Q17`).
+  - Cost: `0 B` extra index storage, `0 MB` extra GPU VRAM, `+24.01 ms` avg warm query latency (`48.40 → 72.41 ms`).
+- See [stage_3/stage3_report.md](stage_3/stage3_report.md) and [stage_3/agent_log.md](stage_3/agent_log.md).
 
 ## Key Limitations
 

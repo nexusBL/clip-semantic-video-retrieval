@@ -1,0 +1,5602 @@
+[
+  {
+    "id": "Q01",
+    "text": "Find the indoor waiting area with several rows of benches.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V1::1170",
+      "video_id": "V1",
+      "frame_idx": 1170,
+      "time_s": 39.0,
+      "score": 0.2766,
+      "global_score": 0.2881,
+      "max_crop_score": 0.265,
+      "best_crop_id": "r0c2",
+      "best_crop_box": [
+        1181,
+        0,
+        1920,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V1::1170",
+        "video_id": "V1",
+        "frame_idx": 1170,
+        "time_s": 39.0,
+        "score": 0.2766,
+        "global_score": 0.2881,
+        "max_crop_score": 0.265,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1620",
+        "video_id": "V1",
+        "frame_idx": 1620,
+        "time_s": 54.0,
+        "score": 0.2751,
+        "global_score": 0.2841,
+        "max_crop_score": 0.2661,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::375",
+        "video_id": "V4",
+        "frame_idx": 375,
+        "time_s": 12.5,
+        "score": 0.275,
+        "global_score": 0.273,
+        "max_crop_score": 0.2769,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1680",
+        "video_id": "V4",
+        "frame_idx": 1680,
+        "time_s": 56.0,
+        "score": 0.2745,
+        "global_score": 0.271,
+        "max_crop_score": 0.2779,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1650",
+        "video_id": "V4",
+        "frame_idx": 1650,
+        "time_s": 55.0,
+        "score": 0.274,
+        "global_score": 0.2695,
+        "max_crop_score": 0.2784,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1515",
+        "video_id": "V1",
+        "frame_idx": 1515,
+        "time_s": 50.5,
+        "score": 0.2737,
+        "global_score": 0.2826,
+        "max_crop_score": 0.2649,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1725",
+        "video_id": "V4",
+        "frame_idx": 1725,
+        "time_s": 57.5,
+        "score": 0.2735,
+        "global_score": 0.2694,
+        "max_crop_score": 0.2776,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1155",
+        "video_id": "V1",
+        "frame_idx": 1155,
+        "time_s": 38.5,
+        "score": 0.2735,
+        "global_score": 0.2846,
+        "max_crop_score": 0.2624,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1530",
+        "video_id": "V4",
+        "frame_idx": 1530,
+        "time_s": 51.0,
+        "score": 0.2733,
+        "global_score": 0.2689,
+        "max_crop_score": 0.2776,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1350",
+        "video_id": "V4",
+        "frame_idx": 1350,
+        "time_s": 45.0,
+        "score": 0.273,
+        "global_score": 0.2605,
+        "max_crop_score": 0.2855,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1395",
+        "video_id": "V1",
+        "frame_idx": 1395,
+        "time_s": 46.5,
+        "score": 0.2729,
+        "global_score": 0.2864,
+        "max_crop_score": 0.2594,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1560",
+        "video_id": "V4",
+        "frame_idx": 1560,
+        "time_s": 52.0,
+        "score": 0.2727,
+        "global_score": 0.2707,
+        "max_crop_score": 0.2748,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1665",
+        "video_id": "V4",
+        "frame_idx": 1665,
+        "time_s": 55.5,
+        "score": 0.2727,
+        "global_score": 0.2693,
+        "max_crop_score": 0.2761,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1065",
+        "video_id": "V1",
+        "frame_idx": 1065,
+        "time_s": 35.5,
+        "score": 0.2723,
+        "global_score": 0.2788,
+        "max_crop_score": 0.2657,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::150",
+        "video_id": "V4",
+        "frame_idx": 150,
+        "time_s": 5.0,
+        "score": 0.2721,
+        "global_score": 0.2648,
+        "max_crop_score": 0.2794,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q02",
+    "text": "Show a large white bus passing through the foreground of a parking lot.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V2::600",
+      "video_id": "V2",
+      "frame_idx": 600,
+      "time_s": 20.0,
+      "score": 0.2863,
+      "global_score": 0.2942,
+      "max_crop_score": 0.2784,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        480,
+        1329,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V2::600",
+        "video_id": "V2",
+        "frame_idx": 600,
+        "time_s": 20.0,
+        "score": 0.2863,
+        "global_score": 0.2942,
+        "max_crop_score": 0.2784,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::570",
+        "video_id": "V2",
+        "frame_idx": 570,
+        "time_s": 19.0,
+        "score": 0.284,
+        "global_score": 0.2914,
+        "max_crop_score": 0.2766,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::585",
+        "video_id": "V2",
+        "frame_idx": 585,
+        "time_s": 19.5,
+        "score": 0.2836,
+        "global_score": 0.289,
+        "max_crop_score": 0.2781,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::555",
+        "video_id": "V2",
+        "frame_idx": 555,
+        "time_s": 18.5,
+        "score": 0.2829,
+        "global_score": 0.2943,
+        "max_crop_score": 0.2714,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::495",
+        "video_id": "V2",
+        "frame_idx": 495,
+        "time_s": 16.5,
+        "score": 0.2808,
+        "global_score": 0.2883,
+        "max_crop_score": 0.2734,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::450",
+        "video_id": "V2",
+        "frame_idx": 450,
+        "time_s": 15.0,
+        "score": 0.2803,
+        "global_score": 0.2881,
+        "max_crop_score": 0.2724,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::510",
+        "video_id": "V2",
+        "frame_idx": 510,
+        "time_s": 17.0,
+        "score": 0.28,
+        "global_score": 0.2876,
+        "max_crop_score": 0.2723,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::540",
+        "video_id": "V2",
+        "frame_idx": 540,
+        "time_s": 18.0,
+        "score": 0.2799,
+        "global_score": 0.2932,
+        "max_crop_score": 0.2665,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::465",
+        "video_id": "V2",
+        "frame_idx": 465,
+        "time_s": 15.5,
+        "score": 0.2781,
+        "global_score": 0.2793,
+        "max_crop_score": 0.2769,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::525",
+        "video_id": "V2",
+        "frame_idx": 525,
+        "time_s": 17.5,
+        "score": 0.2777,
+        "global_score": 0.2871,
+        "max_crop_score": 0.2682,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::480",
+        "video_id": "V2",
+        "frame_idx": 480,
+        "time_s": 16.0,
+        "score": 0.2772,
+        "global_score": 0.2811,
+        "max_crop_score": 0.2734,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::615",
+        "video_id": "V2",
+        "frame_idx": 615,
+        "time_s": 20.5,
+        "score": 0.2766,
+        "global_score": 0.2914,
+        "max_crop_score": 0.2618,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::630",
+        "video_id": "V2",
+        "frame_idx": 630,
+        "time_s": 21.0,
+        "score": 0.274,
+        "global_score": 0.2858,
+        "max_crop_score": 0.2621,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::435",
+        "video_id": "V2",
+        "frame_idx": 435,
+        "time_s": 14.5,
+        "score": 0.2692,
+        "global_score": 0.2729,
+        "max_crop_score": 0.2656,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::405",
+        "video_id": "V2",
+        "frame_idx": 405,
+        "time_s": 13.5,
+        "score": 0.2544,
+        "global_score": 0.2451,
+        "max_crop_score": 0.2637,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q03",
+    "text": "Find someone riding a bicycle between parked cars.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V2::1020",
+      "video_id": "V2",
+      "frame_idx": 1020,
+      "time_s": 34.0,
+      "score": 0.2991,
+      "global_score": 0.2862,
+      "max_crop_score": 0.312,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        480,
+        1329,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V2::1020",
+        "video_id": "V2",
+        "frame_idx": 1020,
+        "time_s": 34.0,
+        "score": 0.2991,
+        "global_score": 0.2862,
+        "max_crop_score": 0.312,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1065",
+        "video_id": "V2",
+        "frame_idx": 1065,
+        "time_s": 35.5,
+        "score": 0.2988,
+        "global_score": 0.2926,
+        "max_crop_score": 0.305,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::975",
+        "video_id": "V2",
+        "frame_idx": 975,
+        "time_s": 32.5,
+        "score": 0.2985,
+        "global_score": 0.2885,
+        "max_crop_score": 0.3085,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1050",
+        "video_id": "V2",
+        "frame_idx": 1050,
+        "time_s": 35.0,
+        "score": 0.2956,
+        "global_score": 0.2837,
+        "max_crop_score": 0.3075,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1035",
+        "video_id": "V2",
+        "frame_idx": 1035,
+        "time_s": 34.5,
+        "score": 0.293,
+        "global_score": 0.2734,
+        "max_crop_score": 0.3126,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::990",
+        "video_id": "V2",
+        "frame_idx": 990,
+        "time_s": 33.0,
+        "score": 0.2836,
+        "global_score": 0.2626,
+        "max_crop_score": 0.3046,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1005",
+        "video_id": "V2",
+        "frame_idx": 1005,
+        "time_s": 33.5,
+        "score": 0.2805,
+        "global_score": 0.2602,
+        "max_crop_score": 0.3009,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::960",
+        "video_id": "V2",
+        "frame_idx": 960,
+        "time_s": 32.0,
+        "score": 0.279,
+        "global_score": 0.2745,
+        "max_crop_score": 0.2834,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::915",
+        "video_id": "V2",
+        "frame_idx": 915,
+        "time_s": 30.5,
+        "score": 0.2735,
+        "global_score": 0.2392,
+        "max_crop_score": 0.3079,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::930",
+        "video_id": "V2",
+        "frame_idx": 930,
+        "time_s": 31.0,
+        "score": 0.2735,
+        "global_score": 0.2387,
+        "max_crop_score": 0.3083,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::945",
+        "video_id": "V2",
+        "frame_idx": 945,
+        "time_s": 31.5,
+        "score": 0.2689,
+        "global_score": 0.2394,
+        "max_crop_score": 0.2984,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::885",
+        "video_id": "V2",
+        "frame_idx": 885,
+        "time_s": 29.5,
+        "score": 0.2679,
+        "global_score": 0.2377,
+        "max_crop_score": 0.2981,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1125",
+        "video_id": "V2",
+        "frame_idx": 1125,
+        "time_s": 37.5,
+        "score": 0.2647,
+        "global_score": 0.2394,
+        "max_crop_score": 0.2899,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1455",
+        "video_id": "V2",
+        "frame_idx": 1455,
+        "time_s": 48.5,
+        "score": 0.2641,
+        "global_score": 0.2652,
+        "max_crop_score": 0.263,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1710",
+        "video_id": "V2",
+        "frame_idx": 1710,
+        "time_s": 57.0,
+        "score": 0.264,
+        "global_score": 0.2689,
+        "max_crop_score": 0.259,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q04",
+    "text": "Find a person seated on a pink or red bench near a window.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V1::1065",
+      "video_id": "V1",
+      "frame_idx": 1065,
+      "time_s": 35.5,
+      "score": 0.2687,
+      "global_score": 0.255,
+      "max_crop_score": 0.2824,
+      "best_crop_id": "r0c1",
+      "best_crop_box": [
+        590,
+        0,
+        1329,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V1::1065",
+        "video_id": "V1",
+        "frame_idx": 1065,
+        "time_s": 35.5,
+        "score": 0.2687,
+        "global_score": 0.255,
+        "max_crop_score": 0.2824,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::255",
+        "video_id": "V1",
+        "frame_idx": 255,
+        "time_s": 8.5,
+        "score": 0.2685,
+        "global_score": 0.2686,
+        "max_crop_score": 0.2684,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1110",
+        "video_id": "V1",
+        "frame_idx": 1110,
+        "time_s": 37.0,
+        "score": 0.2684,
+        "global_score": 0.2586,
+        "max_crop_score": 0.2782,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1125",
+        "video_id": "V1",
+        "frame_idx": 1125,
+        "time_s": 37.5,
+        "score": 0.268,
+        "global_score": 0.2652,
+        "max_crop_score": 0.2709,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1620",
+        "video_id": "V1",
+        "frame_idx": 1620,
+        "time_s": 54.0,
+        "score": 0.2654,
+        "global_score": 0.2583,
+        "max_crop_score": 0.2725,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::555",
+        "video_id": "V1",
+        "frame_idx": 555,
+        "time_s": 18.5,
+        "score": 0.2652,
+        "global_score": 0.265,
+        "max_crop_score": 0.2654,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::390",
+        "video_id": "V1",
+        "frame_idx": 390,
+        "time_s": 13.0,
+        "score": 0.2648,
+        "global_score": 0.2524,
+        "max_crop_score": 0.2773,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1320",
+        "video_id": "V1",
+        "frame_idx": 1320,
+        "time_s": 44.0,
+        "score": 0.2644,
+        "global_score": 0.2593,
+        "max_crop_score": 0.2696,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::645",
+        "video_id": "V1",
+        "frame_idx": 645,
+        "time_s": 21.5,
+        "score": 0.2642,
+        "global_score": 0.2569,
+        "max_crop_score": 0.2716,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1020",
+        "video_id": "V1",
+        "frame_idx": 1020,
+        "time_s": 34.0,
+        "score": 0.264,
+        "global_score": 0.2438,
+        "max_crop_score": 0.2843,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::15",
+        "video_id": "V1",
+        "frame_idx": 15,
+        "time_s": 0.5,
+        "score": 0.2637,
+        "global_score": 0.2536,
+        "max_crop_score": 0.2737,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::840",
+        "video_id": "V1",
+        "frame_idx": 840,
+        "time_s": 28.0,
+        "score": 0.2629,
+        "global_score": 0.2557,
+        "max_crop_score": 0.27,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::405",
+        "video_id": "V1",
+        "frame_idx": 405,
+        "time_s": 13.5,
+        "score": 0.2628,
+        "global_score": 0.2599,
+        "max_crop_score": 0.2657,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::570",
+        "video_id": "V1",
+        "frame_idx": 570,
+        "time_s": 19.0,
+        "score": 0.2627,
+        "global_score": 0.2602,
+        "max_crop_score": 0.2653,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::420",
+        "video_id": "V1",
+        "frame_idx": 420,
+        "time_s": 14.0,
+        "score": 0.2623,
+        "global_score": 0.2554,
+        "max_crop_score": 0.2693,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q05",
+    "text": "Show a pedestrian walking left across the foreground after the bus and bicycle are gone.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V2::615",
+      "video_id": "V2",
+      "frame_idx": 615,
+      "time_s": 20.5,
+      "score": 0.2225,
+      "global_score": 0.2215,
+      "max_crop_score": 0.2235,
+      "best_crop_id": "r1c2",
+      "best_crop_box": [
+        1181,
+        480,
+        1920,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V2::615",
+        "video_id": "V2",
+        "frame_idx": 615,
+        "time_s": 20.5,
+        "score": 0.2225,
+        "global_score": 0.2215,
+        "max_crop_score": 0.2235,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::600",
+        "video_id": "V2",
+        "frame_idx": 600,
+        "time_s": 20.0,
+        "score": 0.2224,
+        "global_score": 0.2193,
+        "max_crop_score": 0.2255,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::570",
+        "video_id": "V2",
+        "frame_idx": 570,
+        "time_s": 19.0,
+        "score": 0.2178,
+        "global_score": 0.222,
+        "max_crop_score": 0.2135,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::585",
+        "video_id": "V2",
+        "frame_idx": 585,
+        "time_s": 19.5,
+        "score": 0.2167,
+        "global_score": 0.2148,
+        "max_crop_score": 0.2186,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::555",
+        "video_id": "V2",
+        "frame_idx": 555,
+        "time_s": 18.5,
+        "score": 0.2161,
+        "global_score": 0.2185,
+        "max_crop_score": 0.2137,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::495",
+        "video_id": "V2",
+        "frame_idx": 495,
+        "time_s": 16.5,
+        "score": 0.2153,
+        "global_score": 0.2162,
+        "max_crop_score": 0.2144,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::630",
+        "video_id": "V2",
+        "frame_idx": 630,
+        "time_s": 21.0,
+        "score": 0.2148,
+        "global_score": 0.2204,
+        "max_crop_score": 0.2093,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1050",
+        "video_id": "V2",
+        "frame_idx": 1050,
+        "time_s": 35.0,
+        "score": 0.2134,
+        "global_score": 0.2075,
+        "max_crop_score": 0.2193,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1065",
+        "video_id": "V2",
+        "frame_idx": 1065,
+        "time_s": 35.5,
+        "score": 0.2128,
+        "global_score": 0.2096,
+        "max_crop_score": 0.2159,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::510",
+        "video_id": "V2",
+        "frame_idx": 510,
+        "time_s": 17.0,
+        "score": 0.2127,
+        "global_score": 0.2108,
+        "max_crop_score": 0.2146,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::465",
+        "video_id": "V2",
+        "frame_idx": 465,
+        "time_s": 15.5,
+        "score": 0.2122,
+        "global_score": 0.2058,
+        "max_crop_score": 0.2187,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::480",
+        "video_id": "V2",
+        "frame_idx": 480,
+        "time_s": 16.0,
+        "score": 0.2113,
+        "global_score": 0.2091,
+        "max_crop_score": 0.2135,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::645",
+        "video_id": "V2",
+        "frame_idx": 645,
+        "time_s": 21.5,
+        "score": 0.2109,
+        "global_score": 0.1991,
+        "max_crop_score": 0.2228,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::540",
+        "video_id": "V2",
+        "frame_idx": 540,
+        "time_s": 18.0,
+        "score": 0.2106,
+        "global_score": 0.2132,
+        "max_crop_score": 0.2079,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::975",
+        "video_id": "V2",
+        "frame_idx": 975,
+        "time_s": 32.5,
+        "score": 0.2101,
+        "global_score": 0.2047,
+        "max_crop_score": 0.2154,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q06",
+    "text": "Find a camouflage-pattern backpack resting on a black bench.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V1::1680",
+      "video_id": "V1",
+      "frame_idx": 1680,
+      "time_s": 56.0,
+      "score": 0.2447,
+      "global_score": 0.2202,
+      "max_crop_score": 0.2692,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        480,
+        1329,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V1::1680",
+        "video_id": "V1",
+        "frame_idx": 1680,
+        "time_s": 56.0,
+        "score": 0.2447,
+        "global_score": 0.2202,
+        "max_crop_score": 0.2692,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1185",
+        "video_id": "V1",
+        "frame_idx": 1185,
+        "time_s": 39.5,
+        "score": 0.2446,
+        "global_score": 0.2262,
+        "max_crop_score": 0.263,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1710",
+        "video_id": "V1",
+        "frame_idx": 1710,
+        "time_s": 57.0,
+        "score": 0.2443,
+        "global_score": 0.2215,
+        "max_crop_score": 0.2671,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1170",
+        "video_id": "V1",
+        "frame_idx": 1170,
+        "time_s": 39.0,
+        "score": 0.2433,
+        "global_score": 0.2216,
+        "max_crop_score": 0.2651,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::255",
+        "video_id": "V1",
+        "frame_idx": 255,
+        "time_s": 8.5,
+        "score": 0.2429,
+        "global_score": 0.2234,
+        "max_crop_score": 0.2624,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::465",
+        "video_id": "V1",
+        "frame_idx": 465,
+        "time_s": 15.5,
+        "score": 0.2426,
+        "global_score": 0.2155,
+        "max_crop_score": 0.2697,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::555",
+        "video_id": "V1",
+        "frame_idx": 555,
+        "time_s": 18.5,
+        "score": 0.242,
+        "global_score": 0.2221,
+        "max_crop_score": 0.262,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1725",
+        "video_id": "V1",
+        "frame_idx": 1725,
+        "time_s": 57.5,
+        "score": 0.2419,
+        "global_score": 0.2178,
+        "max_crop_score": 0.266,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1695",
+        "video_id": "V1",
+        "frame_idx": 1695,
+        "time_s": 56.5,
+        "score": 0.2416,
+        "global_score": 0.2179,
+        "max_crop_score": 0.2654,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1620",
+        "video_id": "V1",
+        "frame_idx": 1620,
+        "time_s": 54.0,
+        "score": 0.2409,
+        "global_score": 0.2139,
+        "max_crop_score": 0.268,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1590",
+        "video_id": "V1",
+        "frame_idx": 1590,
+        "time_s": 53.0,
+        "score": 0.2408,
+        "global_score": 0.2122,
+        "max_crop_score": 0.2695,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1605",
+        "video_id": "V1",
+        "frame_idx": 1605,
+        "time_s": 53.5,
+        "score": 0.2399,
+        "global_score": 0.2119,
+        "max_crop_score": 0.268,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::570",
+        "video_id": "V1",
+        "frame_idx": 570,
+        "time_s": 19.0,
+        "score": 0.2399,
+        "global_score": 0.2194,
+        "max_crop_score": 0.2604,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1155",
+        "video_id": "V1",
+        "frame_idx": 1155,
+        "time_s": 38.5,
+        "score": 0.2396,
+        "global_score": 0.2148,
+        "max_crop_score": 0.2644,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1755",
+        "video_id": "V1",
+        "frame_idx": 1755,
+        "time_s": 58.5,
+        "score": 0.2393,
+        "global_score": 0.2116,
+        "max_crop_score": 0.267,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q07",
+    "text": "Show a small red fire hydrant on grass at the edge of a parking lot.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V2::1470",
+      "video_id": "V2",
+      "frame_idx": 1470,
+      "time_s": 49.0,
+      "score": 0.2399,
+      "global_score": 0.234,
+      "max_crop_score": 0.2458,
+      "best_crop_id": "r1c2",
+      "best_crop_box": [
+        1181,
+        480,
+        1920,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V2::1470",
+        "video_id": "V2",
+        "frame_idx": 1470,
+        "time_s": 49.0,
+        "score": 0.2399,
+        "global_score": 0.234,
+        "max_crop_score": 0.2458,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1650",
+        "video_id": "V2",
+        "frame_idx": 1650,
+        "time_s": 55.0,
+        "score": 0.2397,
+        "global_score": 0.2395,
+        "max_crop_score": 0.2399,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1485",
+        "video_id": "V2",
+        "frame_idx": 1485,
+        "time_s": 49.5,
+        "score": 0.2392,
+        "global_score": 0.2326,
+        "max_crop_score": 0.2457,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1455",
+        "video_id": "V2",
+        "frame_idx": 1455,
+        "time_s": 48.5,
+        "score": 0.2388,
+        "global_score": 0.2356,
+        "max_crop_score": 0.2419,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1710",
+        "video_id": "V2",
+        "frame_idx": 1710,
+        "time_s": 57.0,
+        "score": 0.2388,
+        "global_score": 0.2341,
+        "max_crop_score": 0.2434,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1740",
+        "video_id": "V2",
+        "frame_idx": 1740,
+        "time_s": 58.0,
+        "score": 0.2386,
+        "global_score": 0.2345,
+        "max_crop_score": 0.2428,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1725",
+        "video_id": "V2",
+        "frame_idx": 1725,
+        "time_s": 57.5,
+        "score": 0.2381,
+        "global_score": 0.2339,
+        "max_crop_score": 0.2423,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::735",
+        "video_id": "V2",
+        "frame_idx": 735,
+        "time_s": 24.5,
+        "score": 0.237,
+        "global_score": 0.2351,
+        "max_crop_score": 0.2389,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1635",
+        "video_id": "V2",
+        "frame_idx": 1635,
+        "time_s": 54.5,
+        "score": 0.2366,
+        "global_score": 0.2361,
+        "max_crop_score": 0.2372,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1665",
+        "video_id": "V2",
+        "frame_idx": 1665,
+        "time_s": 55.5,
+        "score": 0.2366,
+        "global_score": 0.233,
+        "max_crop_score": 0.2402,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1695",
+        "video_id": "V2",
+        "frame_idx": 1695,
+        "time_s": 56.5,
+        "score": 0.2363,
+        "global_score": 0.2323,
+        "max_crop_score": 0.2403,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1605",
+        "video_id": "V2",
+        "frame_idx": 1605,
+        "time_s": 53.5,
+        "score": 0.2357,
+        "global_score": 0.2323,
+        "max_crop_score": 0.2392,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1545",
+        "video_id": "V2",
+        "frame_idx": 1545,
+        "time_s": 51.5,
+        "score": 0.2355,
+        "global_score": 0.2332,
+        "max_crop_score": 0.2378,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1590",
+        "video_id": "V2",
+        "frame_idx": 1590,
+        "time_s": 53.0,
+        "score": 0.2354,
+        "global_score": 0.2326,
+        "max_crop_score": 0.2383,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::810",
+        "video_id": "V2",
+        "frame_idx": 810,
+        "time_s": 27.0,
+        "score": 0.2354,
+        "global_score": 0.2331,
+        "max_crop_score": 0.2377,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q08",
+    "text": "Find the silver drink dispensers on a table near the gym bleachers.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V3::795",
+      "video_id": "V3",
+      "frame_idx": 795,
+      "time_s": 26.5,
+      "score": 0.2727,
+      "global_score": 0.2459,
+      "max_crop_score": 0.2995,
+      "best_crop_id": "r1c0",
+      "best_crop_box": [
+        0,
+        480,
+        739,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V3::795",
+        "video_id": "V3",
+        "frame_idx": 795,
+        "time_s": 26.5,
+        "score": 0.2727,
+        "global_score": 0.2459,
+        "max_crop_score": 0.2995,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::465",
+        "video_id": "V3",
+        "frame_idx": 465,
+        "time_s": 15.5,
+        "score": 0.2727,
+        "global_score": 0.247,
+        "max_crop_score": 0.2984,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::780",
+        "video_id": "V3",
+        "frame_idx": 780,
+        "time_s": 26.0,
+        "score": 0.272,
+        "global_score": 0.2455,
+        "max_crop_score": 0.2984,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::450",
+        "video_id": "V3",
+        "frame_idx": 450,
+        "time_s": 15.0,
+        "score": 0.2718,
+        "global_score": 0.2485,
+        "max_crop_score": 0.2951,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::240",
+        "video_id": "V3",
+        "frame_idx": 240,
+        "time_s": 8.0,
+        "score": 0.2717,
+        "global_score": 0.2468,
+        "max_crop_score": 0.2967,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::480",
+        "video_id": "V3",
+        "frame_idx": 480,
+        "time_s": 16.0,
+        "score": 0.2716,
+        "global_score": 0.2466,
+        "max_crop_score": 0.2966,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::735",
+        "video_id": "V3",
+        "frame_idx": 735,
+        "time_s": 24.5,
+        "score": 0.2713,
+        "global_score": 0.2448,
+        "max_crop_score": 0.2977,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::495",
+        "video_id": "V3",
+        "frame_idx": 495,
+        "time_s": 16.5,
+        "score": 0.2712,
+        "global_score": 0.2457,
+        "max_crop_score": 0.2968,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::510",
+        "video_id": "V3",
+        "frame_idx": 510,
+        "time_s": 17.0,
+        "score": 0.271,
+        "global_score": 0.2437,
+        "max_crop_score": 0.2983,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::210",
+        "video_id": "V3",
+        "frame_idx": 210,
+        "time_s": 7.0,
+        "score": 0.2709,
+        "global_score": 0.2436,
+        "max_crop_score": 0.2983,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::225",
+        "video_id": "V3",
+        "frame_idx": 225,
+        "time_s": 7.5,
+        "score": 0.2708,
+        "global_score": 0.2456,
+        "max_crop_score": 0.2959,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::660",
+        "video_id": "V3",
+        "frame_idx": 660,
+        "time_s": 22.0,
+        "score": 0.2705,
+        "global_score": 0.2426,
+        "max_crop_score": 0.2984,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::555",
+        "video_id": "V3",
+        "frame_idx": 555,
+        "time_s": 18.5,
+        "score": 0.2703,
+        "global_score": 0.2451,
+        "max_crop_score": 0.2956,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::765",
+        "video_id": "V3",
+        "frame_idx": 765,
+        "time_s": 25.5,
+        "score": 0.2702,
+        "global_score": 0.2433,
+        "max_crop_score": 0.2972,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::690",
+        "video_id": "V3",
+        "frame_idx": 690,
+        "time_s": 23.0,
+        "score": 0.2702,
+        "global_score": 0.2416,
+        "max_crop_score": 0.2987,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q09",
+    "text": "Find the orange snack packets on a folding table near lockers.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V4::525",
+      "video_id": "V4",
+      "frame_idx": 525,
+      "time_s": 17.5,
+      "score": 0.2868,
+      "global_score": 0.281,
+      "max_crop_score": 0.2926,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        476,
+        1329,
+        1072
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V4::525",
+        "video_id": "V4",
+        "frame_idx": 525,
+        "time_s": 17.5,
+        "score": 0.2868,
+        "global_score": 0.281,
+        "max_crop_score": 0.2926,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1680",
+        "video_id": "V4",
+        "frame_idx": 1680,
+        "time_s": 56.0,
+        "score": 0.2865,
+        "global_score": 0.2659,
+        "max_crop_score": 0.3071,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::105",
+        "video_id": "V4",
+        "frame_idx": 105,
+        "time_s": 3.5,
+        "score": 0.2864,
+        "global_score": 0.2759,
+        "max_crop_score": 0.2968,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::135",
+        "video_id": "V4",
+        "frame_idx": 135,
+        "time_s": 4.5,
+        "score": 0.2862,
+        "global_score": 0.2824,
+        "max_crop_score": 0.2899,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::675",
+        "video_id": "V4",
+        "frame_idx": 675,
+        "time_s": 22.5,
+        "score": 0.2845,
+        "global_score": 0.2821,
+        "max_crop_score": 0.2869,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::345",
+        "video_id": "V4",
+        "frame_idx": 345,
+        "time_s": 11.5,
+        "score": 0.2841,
+        "global_score": 0.2813,
+        "max_crop_score": 0.2869,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::660",
+        "video_id": "V4",
+        "frame_idx": 660,
+        "time_s": 22.0,
+        "score": 0.2837,
+        "global_score": 0.283,
+        "max_crop_score": 0.2845,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::600",
+        "video_id": "V4",
+        "frame_idx": 600,
+        "time_s": 20.0,
+        "score": 0.2836,
+        "global_score": 0.2866,
+        "max_crop_score": 0.2805,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::540",
+        "video_id": "V4",
+        "frame_idx": 540,
+        "time_s": 18.0,
+        "score": 0.2832,
+        "global_score": 0.281,
+        "max_crop_score": 0.2855,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1575",
+        "video_id": "V4",
+        "frame_idx": 1575,
+        "time_s": 52.5,
+        "score": 0.2825,
+        "global_score": 0.2577,
+        "max_crop_score": 0.3074,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::630",
+        "video_id": "V4",
+        "frame_idx": 630,
+        "time_s": 21.0,
+        "score": 0.2823,
+        "global_score": 0.2887,
+        "max_crop_score": 0.276,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::555",
+        "video_id": "V4",
+        "frame_idx": 555,
+        "time_s": 18.5,
+        "score": 0.2823,
+        "global_score": 0.283,
+        "max_crop_score": 0.2817,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::615",
+        "video_id": "V4",
+        "frame_idx": 615,
+        "time_s": 20.5,
+        "score": 0.2819,
+        "global_score": 0.2848,
+        "max_crop_score": 0.279,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::585",
+        "video_id": "V4",
+        "frame_idx": 585,
+        "time_s": 19.5,
+        "score": 0.2814,
+        "global_score": 0.2851,
+        "max_crop_score": 0.2777,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1725",
+        "video_id": "V4",
+        "frame_idx": 1725,
+        "time_s": 57.5,
+        "score": 0.2813,
+        "global_score": 0.2589,
+        "max_crop_score": 0.3036,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q10",
+    "text": "Show a person in a red top standing on the wooden gym floor to the left of the entire block of chairs.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V3::30",
+      "video_id": "V3",
+      "frame_idx": 30,
+      "time_s": 1.0,
+      "score": 0.3112,
+      "global_score": 0.3038,
+      "max_crop_score": 0.3185,
+      "best_crop_id": "r0c2",
+      "best_crop_box": [
+        1181,
+        0,
+        1920,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V3::30",
+        "video_id": "V3",
+        "frame_idx": 30,
+        "time_s": 1.0,
+        "score": 0.3112,
+        "global_score": 0.3038,
+        "max_crop_score": 0.3185,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1155",
+        "video_id": "V3",
+        "frame_idx": 1155,
+        "time_s": 38.5,
+        "score": 0.3111,
+        "global_score": 0.3079,
+        "max_crop_score": 0.3143,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1005",
+        "video_id": "V3",
+        "frame_idx": 1005,
+        "time_s": 33.5,
+        "score": 0.3109,
+        "global_score": 0.302,
+        "max_crop_score": 0.3197,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::975",
+        "video_id": "V3",
+        "frame_idx": 975,
+        "time_s": 32.5,
+        "score": 0.3105,
+        "global_score": 0.3026,
+        "max_crop_score": 0.3184,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::690",
+        "video_id": "V3",
+        "frame_idx": 690,
+        "time_s": 23.0,
+        "score": 0.3105,
+        "global_score": 0.2972,
+        "max_crop_score": 0.3237,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1170",
+        "video_id": "V3",
+        "frame_idx": 1170,
+        "time_s": 39.0,
+        "score": 0.3102,
+        "global_score": 0.3038,
+        "max_crop_score": 0.3167,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::435",
+        "video_id": "V3",
+        "frame_idx": 435,
+        "time_s": 14.5,
+        "score": 0.3101,
+        "global_score": 0.3023,
+        "max_crop_score": 0.318,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1065",
+        "video_id": "V3",
+        "frame_idx": 1065,
+        "time_s": 35.5,
+        "score": 0.31,
+        "global_score": 0.2991,
+        "max_crop_score": 0.3209,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::345",
+        "video_id": "V3",
+        "frame_idx": 345,
+        "time_s": 11.5,
+        "score": 0.31,
+        "global_score": 0.2996,
+        "max_crop_score": 0.3204,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::330",
+        "video_id": "V3",
+        "frame_idx": 330,
+        "time_s": 11.0,
+        "score": 0.3097,
+        "global_score": 0.3065,
+        "max_crop_score": 0.313,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::165",
+        "video_id": "V3",
+        "frame_idx": 165,
+        "time_s": 5.5,
+        "score": 0.309,
+        "global_score": 0.2986,
+        "max_crop_score": 0.3193,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::825",
+        "video_id": "V3",
+        "frame_idx": 825,
+        "time_s": 27.5,
+        "score": 0.3088,
+        "global_score": 0.2973,
+        "max_crop_score": 0.3203,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::180",
+        "video_id": "V3",
+        "frame_idx": 180,
+        "time_s": 6.0,
+        "score": 0.3088,
+        "global_score": 0.298,
+        "max_crop_score": 0.3197,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::990",
+        "video_id": "V3",
+        "frame_idx": 990,
+        "time_s": 33.0,
+        "score": 0.3088,
+        "global_score": 0.2974,
+        "max_crop_score": 0.3202,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1110",
+        "video_id": "V3",
+        "frame_idx": 1110,
+        "time_s": 37.0,
+        "score": 0.3087,
+        "global_score": 0.3007,
+        "max_crop_score": 0.3167,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q11",
+    "text": "Find a person in a black jacket, green shoes and a high bun bending over a bag on the floor.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V1::1725",
+      "video_id": "V1",
+      "frame_idx": 1725,
+      "time_s": 57.5,
+      "score": 0.2809,
+      "global_score": 0.275,
+      "max_crop_score": 0.2868,
+      "best_crop_id": "r0c1",
+      "best_crop_box": [
+        590,
+        0,
+        1329,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V1::1725",
+        "video_id": "V1",
+        "frame_idx": 1725,
+        "time_s": 57.5,
+        "score": 0.2809,
+        "global_score": 0.275,
+        "max_crop_score": 0.2868,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::120",
+        "video_id": "V1",
+        "frame_idx": 120,
+        "time_s": 4.0,
+        "score": 0.2785,
+        "global_score": 0.2791,
+        "max_crop_score": 0.2778,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::105",
+        "video_id": "V1",
+        "frame_idx": 105,
+        "time_s": 3.5,
+        "score": 0.278,
+        "global_score": 0.2765,
+        "max_crop_score": 0.2796,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::240",
+        "video_id": "V1",
+        "frame_idx": 240,
+        "time_s": 8.0,
+        "score": 0.2766,
+        "global_score": 0.2737,
+        "max_crop_score": 0.2796,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1770",
+        "video_id": "V1",
+        "frame_idx": 1770,
+        "time_s": 59.0,
+        "score": 0.2761,
+        "global_score": 0.2683,
+        "max_crop_score": 0.2838,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1785",
+        "video_id": "V1",
+        "frame_idx": 1785,
+        "time_s": 59.5,
+        "score": 0.2754,
+        "global_score": 0.2676,
+        "max_crop_score": 0.2832,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1755",
+        "video_id": "V1",
+        "frame_idx": 1755,
+        "time_s": 58.5,
+        "score": 0.2751,
+        "global_score": 0.268,
+        "max_crop_score": 0.2822,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1710",
+        "video_id": "V1",
+        "frame_idx": 1710,
+        "time_s": 57.0,
+        "score": 0.2748,
+        "global_score": 0.2632,
+        "max_crop_score": 0.2865,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1680",
+        "video_id": "V1",
+        "frame_idx": 1680,
+        "time_s": 56.0,
+        "score": 0.2747,
+        "global_score": 0.2693,
+        "max_crop_score": 0.2801,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::90",
+        "video_id": "V1",
+        "frame_idx": 90,
+        "time_s": 3.0,
+        "score": 0.2744,
+        "global_score": 0.2689,
+        "max_crop_score": 0.28,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1665",
+        "video_id": "V4",
+        "frame_idx": 1665,
+        "time_s": 55.5,
+        "score": 0.2739,
+        "global_score": 0.2613,
+        "max_crop_score": 0.2864,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::45",
+        "video_id": "V1",
+        "frame_idx": 45,
+        "time_s": 1.5,
+        "score": 0.2738,
+        "global_score": 0.2606,
+        "max_crop_score": 0.2871,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::285",
+        "video_id": "V1",
+        "frame_idx": 285,
+        "time_s": 9.5,
+        "score": 0.2738,
+        "global_score": 0.2654,
+        "max_crop_score": 0.2823,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1740",
+        "video_id": "V1",
+        "frame_idx": 1740,
+        "time_s": 58.0,
+        "score": 0.2736,
+        "global_score": 0.2674,
+        "max_crop_score": 0.2797,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::225",
+        "video_id": "V1",
+        "frame_idx": 225,
+        "time_s": 7.5,
+        "score": 0.2731,
+        "global_score": 0.2663,
+        "max_crop_score": 0.2798,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q12",
+    "text": "Find someone in light blue reaching toward the drinks on the table next to the gym bleachers.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V3::240",
+      "video_id": "V3",
+      "frame_idx": 240,
+      "time_s": 8.0,
+      "score": 0.2992,
+      "global_score": 0.2821,
+      "max_crop_score": 0.3163,
+      "best_crop_id": "r1c0",
+      "best_crop_box": [
+        0,
+        480,
+        739,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V3::240",
+        "video_id": "V3",
+        "frame_idx": 240,
+        "time_s": 8.0,
+        "score": 0.2992,
+        "global_score": 0.2821,
+        "max_crop_score": 0.3163,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::210",
+        "video_id": "V3",
+        "frame_idx": 210,
+        "time_s": 7.0,
+        "score": 0.299,
+        "global_score": 0.2815,
+        "max_crop_score": 0.3165,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::225",
+        "video_id": "V3",
+        "frame_idx": 225,
+        "time_s": 7.5,
+        "score": 0.298,
+        "global_score": 0.2807,
+        "max_crop_score": 0.3154,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::30",
+        "video_id": "V3",
+        "frame_idx": 30,
+        "time_s": 1.0,
+        "score": 0.298,
+        "global_score": 0.276,
+        "max_crop_score": 0.32,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::270",
+        "video_id": "V3",
+        "frame_idx": 270,
+        "time_s": 9.0,
+        "score": 0.2979,
+        "global_score": 0.279,
+        "max_crop_score": 0.3168,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1005",
+        "video_id": "V3",
+        "frame_idx": 1005,
+        "time_s": 33.5,
+        "score": 0.2979,
+        "global_score": 0.2805,
+        "max_crop_score": 0.3153,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::15",
+        "video_id": "V3",
+        "frame_idx": 15,
+        "time_s": 0.5,
+        "score": 0.2978,
+        "global_score": 0.2778,
+        "max_crop_score": 0.3179,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::510",
+        "video_id": "V3",
+        "frame_idx": 510,
+        "time_s": 17.0,
+        "score": 0.2978,
+        "global_score": 0.2809,
+        "max_crop_score": 0.3148,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::780",
+        "video_id": "V3",
+        "frame_idx": 780,
+        "time_s": 26.0,
+        "score": 0.2977,
+        "global_score": 0.278,
+        "max_crop_score": 0.3173,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::975",
+        "video_id": "V3",
+        "frame_idx": 975,
+        "time_s": 32.5,
+        "score": 0.2973,
+        "global_score": 0.2788,
+        "max_crop_score": 0.3158,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::195",
+        "video_id": "V3",
+        "frame_idx": 195,
+        "time_s": 6.5,
+        "score": 0.2973,
+        "global_score": 0.2786,
+        "max_crop_score": 0.3161,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::45",
+        "video_id": "V3",
+        "frame_idx": 45,
+        "time_s": 1.5,
+        "score": 0.2971,
+        "global_score": 0.2778,
+        "max_crop_score": 0.3163,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::495",
+        "video_id": "V3",
+        "frame_idx": 495,
+        "time_s": 16.5,
+        "score": 0.2969,
+        "global_score": 0.2789,
+        "max_crop_score": 0.3148,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::480",
+        "video_id": "V3",
+        "frame_idx": 480,
+        "time_s": 16.0,
+        "score": 0.2968,
+        "global_score": 0.2799,
+        "max_crop_score": 0.3138,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::855",
+        "video_id": "V3",
+        "frame_idx": 855,
+        "time_s": 28.5,
+        "score": 0.2966,
+        "global_score": 0.2789,
+        "max_crop_score": 0.3143,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q13",
+    "text": "Find a person in a blue shirt getting up from the chair behind the snack table.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V4::1170",
+      "video_id": "V4",
+      "frame_idx": 1170,
+      "time_s": 39.0,
+      "score": 0.2944,
+      "global_score": 0.284,
+      "max_crop_score": 0.3048,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        476,
+        1329,
+        1072
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V4::1170",
+        "video_id": "V4",
+        "frame_idx": 1170,
+        "time_s": 39.0,
+        "score": 0.2944,
+        "global_score": 0.284,
+        "max_crop_score": 0.3048,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1200",
+        "video_id": "V4",
+        "frame_idx": 1200,
+        "time_s": 40.0,
+        "score": 0.2944,
+        "global_score": 0.2874,
+        "max_crop_score": 0.3013,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1605",
+        "video_id": "V4",
+        "frame_idx": 1605,
+        "time_s": 53.5,
+        "score": 0.293,
+        "global_score": 0.2841,
+        "max_crop_score": 0.3019,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1740",
+        "video_id": "V4",
+        "frame_idx": 1740,
+        "time_s": 58.0,
+        "score": 0.2929,
+        "global_score": 0.2943,
+        "max_crop_score": 0.2915,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1725",
+        "video_id": "V4",
+        "frame_idx": 1725,
+        "time_s": 57.5,
+        "score": 0.2924,
+        "global_score": 0.2836,
+        "max_crop_score": 0.3012,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1575",
+        "video_id": "V4",
+        "frame_idx": 1575,
+        "time_s": 52.5,
+        "score": 0.2924,
+        "global_score": 0.2828,
+        "max_crop_score": 0.3019,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1710",
+        "video_id": "V4",
+        "frame_idx": 1710,
+        "time_s": 57.0,
+        "score": 0.2922,
+        "global_score": 0.2857,
+        "max_crop_score": 0.2987,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1680",
+        "video_id": "V4",
+        "frame_idx": 1680,
+        "time_s": 56.0,
+        "score": 0.2911,
+        "global_score": 0.2863,
+        "max_crop_score": 0.2959,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::540",
+        "video_id": "V4",
+        "frame_idx": 540,
+        "time_s": 18.0,
+        "score": 0.2904,
+        "global_score": 0.283,
+        "max_crop_score": 0.2979,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1395",
+        "video_id": "V4",
+        "frame_idx": 1395,
+        "time_s": 46.5,
+        "score": 0.2903,
+        "global_score": 0.2791,
+        "max_crop_score": 0.3015,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::525",
+        "video_id": "V4",
+        "frame_idx": 525,
+        "time_s": 17.5,
+        "score": 0.2903,
+        "global_score": 0.2816,
+        "max_crop_score": 0.2989,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1695",
+        "video_id": "V4",
+        "frame_idx": 1695,
+        "time_s": 56.5,
+        "score": 0.2901,
+        "global_score": 0.2832,
+        "max_crop_score": 0.297,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::555",
+        "video_id": "V4",
+        "frame_idx": 555,
+        "time_s": 18.5,
+        "score": 0.2899,
+        "global_score": 0.2839,
+        "max_crop_score": 0.2958,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1365",
+        "video_id": "V4",
+        "frame_idx": 1365,
+        "time_s": 45.5,
+        "score": 0.2894,
+        "global_score": 0.2838,
+        "max_crop_score": 0.295,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1560",
+        "video_id": "V4",
+        "frame_idx": 1560,
+        "time_s": 52.0,
+        "score": 0.2894,
+        "global_score": 0.2852,
+        "max_crop_score": 0.2936,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q14",
+    "text": "Show a cyclist riding across the wooden floor of the gym.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V3::1290",
+      "video_id": "V3",
+      "frame_idx": 1290,
+      "time_s": 43.0,
+      "score": 0.2923,
+      "global_score": 0.2743,
+      "max_crop_score": 0.3103,
+      "best_crop_id": "r1c2",
+      "best_crop_box": [
+        1181,
+        480,
+        1920,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V3::1290",
+        "video_id": "V3",
+        "frame_idx": 1290,
+        "time_s": 43.0,
+        "score": 0.2923,
+        "global_score": 0.2743,
+        "max_crop_score": 0.3103,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1305",
+        "video_id": "V3",
+        "frame_idx": 1305,
+        "time_s": 43.5,
+        "score": 0.2886,
+        "global_score": 0.2642,
+        "max_crop_score": 0.313,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1365",
+        "video_id": "V3",
+        "frame_idx": 1365,
+        "time_s": 45.5,
+        "score": 0.2883,
+        "global_score": 0.2592,
+        "max_crop_score": 0.3174,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1275",
+        "video_id": "V3",
+        "frame_idx": 1275,
+        "time_s": 42.5,
+        "score": 0.288,
+        "global_score": 0.2688,
+        "max_crop_score": 0.3072,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1380",
+        "video_id": "V3",
+        "frame_idx": 1380,
+        "time_s": 46.0,
+        "score": 0.287,
+        "global_score": 0.262,
+        "max_crop_score": 0.312,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1515",
+        "video_id": "V3",
+        "frame_idx": 1515,
+        "time_s": 50.5,
+        "score": 0.2864,
+        "global_score": 0.2685,
+        "max_crop_score": 0.3043,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1335",
+        "video_id": "V3",
+        "frame_idx": 1335,
+        "time_s": 44.5,
+        "score": 0.2861,
+        "global_score": 0.26,
+        "max_crop_score": 0.3123,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1575",
+        "video_id": "V3",
+        "frame_idx": 1575,
+        "time_s": 52.5,
+        "score": 0.2855,
+        "global_score": 0.2645,
+        "max_crop_score": 0.3064,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1320",
+        "video_id": "V3",
+        "frame_idx": 1320,
+        "time_s": 44.0,
+        "score": 0.2852,
+        "global_score": 0.2592,
+        "max_crop_score": 0.3112,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1395",
+        "video_id": "V3",
+        "frame_idx": 1395,
+        "time_s": 46.5,
+        "score": 0.285,
+        "global_score": 0.2626,
+        "max_crop_score": 0.3074,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1500",
+        "video_id": "V3",
+        "frame_idx": 1500,
+        "time_s": 50.0,
+        "score": 0.2842,
+        "global_score": 0.2562,
+        "max_crop_score": 0.3123,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1560",
+        "video_id": "V3",
+        "frame_idx": 1560,
+        "time_s": 52.0,
+        "score": 0.2835,
+        "global_score": 0.2613,
+        "max_crop_score": 0.3056,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1350",
+        "video_id": "V3",
+        "frame_idx": 1350,
+        "time_s": 45.0,
+        "score": 0.2833,
+        "global_score": 0.2571,
+        "max_crop_score": 0.3096,
+        "best_crop_id": "r1c0",
+        "best_crop_box": [
+          0,
+          480,
+          739,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1530",
+        "video_id": "V3",
+        "frame_idx": 1530,
+        "time_s": 51.0,
+        "score": 0.2832,
+        "global_score": 0.2641,
+        "max_crop_score": 0.3024,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V3::1455",
+        "video_id": "V3",
+        "frame_idx": 1455,
+        "time_s": 48.5,
+        "score": 0.2827,
+        "global_score": 0.2684,
+        "max_crop_score": 0.2971,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q15",
+    "text": "Show the small freestanding sign on a slim black pole beside the pale wall in the waiting room.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V4::810",
+      "video_id": "V4",
+      "frame_idx": 810,
+      "time_s": 27.0,
+      "score": 0.2591,
+      "global_score": 0.2502,
+      "max_crop_score": 0.268,
+      "best_crop_id": "r0c0",
+      "best_crop_box": [
+        0,
+        0,
+        739,
+        596
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V4::810",
+        "video_id": "V4",
+        "frame_idx": 810,
+        "time_s": 27.0,
+        "score": 0.2591,
+        "global_score": 0.2502,
+        "max_crop_score": 0.268,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::750",
+        "video_id": "V4",
+        "frame_idx": 750,
+        "time_s": 25.0,
+        "score": 0.2585,
+        "global_score": 0.2423,
+        "max_crop_score": 0.2747,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::990",
+        "video_id": "V4",
+        "frame_idx": 990,
+        "time_s": 33.0,
+        "score": 0.2577,
+        "global_score": 0.245,
+        "max_crop_score": 0.2704,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::795",
+        "video_id": "V4",
+        "frame_idx": 795,
+        "time_s": 26.5,
+        "score": 0.2569,
+        "global_score": 0.248,
+        "max_crop_score": 0.2658,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1200",
+        "video_id": "V4",
+        "frame_idx": 1200,
+        "time_s": 40.0,
+        "score": 0.2566,
+        "global_score": 0.2365,
+        "max_crop_score": 0.2768,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::210",
+        "video_id": "V4",
+        "frame_idx": 210,
+        "time_s": 7.0,
+        "score": 0.2563,
+        "global_score": 0.2443,
+        "max_crop_score": 0.2684,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1035",
+        "video_id": "V4",
+        "frame_idx": 1035,
+        "time_s": 34.5,
+        "score": 0.2561,
+        "global_score": 0.2415,
+        "max_crop_score": 0.2707,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::840",
+        "video_id": "V4",
+        "frame_idx": 840,
+        "time_s": 28.0,
+        "score": 0.2558,
+        "global_score": 0.2446,
+        "max_crop_score": 0.267,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::825",
+        "video_id": "V4",
+        "frame_idx": 825,
+        "time_s": 27.5,
+        "score": 0.2554,
+        "global_score": 0.2427,
+        "max_crop_score": 0.2682,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::390",
+        "video_id": "V4",
+        "frame_idx": 390,
+        "time_s": 13.0,
+        "score": 0.2546,
+        "global_score": 0.2428,
+        "max_crop_score": 0.2664,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1125",
+        "video_id": "V4",
+        "frame_idx": 1125,
+        "time_s": 37.5,
+        "score": 0.2543,
+        "global_score": 0.24,
+        "max_crop_score": 0.2686,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::180",
+        "video_id": "V4",
+        "frame_idx": 180,
+        "time_s": 6.0,
+        "score": 0.2543,
+        "global_score": 0.2398,
+        "max_crop_score": 0.2688,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::885",
+        "video_id": "V4",
+        "frame_idx": 885,
+        "time_s": 29.5,
+        "score": 0.254,
+        "global_score": 0.2406,
+        "max_crop_score": 0.2674,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::780",
+        "video_id": "V4",
+        "frame_idx": 780,
+        "time_s": 26.0,
+        "score": 0.2538,
+        "global_score": 0.2404,
+        "max_crop_score": 0.2671,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1050",
+        "video_id": "V4",
+        "frame_idx": 1050,
+        "time_s": 35.0,
+        "score": 0.2537,
+        "global_score": 0.2413,
+        "max_crop_score": 0.2661,
+        "best_crop_id": "r0c0",
+        "best_crop_box": [
+          0,
+          0,
+          739,
+          596
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q16",
+    "text": "Find a bright yellow school bus driving past the parked cars.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V2::1275",
+      "video_id": "V2",
+      "frame_idx": 1275,
+      "time_s": 42.5,
+      "score": 0.2644,
+      "global_score": 0.2731,
+      "max_crop_score": 0.2556,
+      "best_crop_id": "r0c2",
+      "best_crop_box": [
+        1181,
+        0,
+        1920,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V2::1275",
+        "video_id": "V2",
+        "frame_idx": 1275,
+        "time_s": 42.5,
+        "score": 0.2644,
+        "global_score": 0.2731,
+        "max_crop_score": 0.2556,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::630",
+        "video_id": "V2",
+        "frame_idx": 630,
+        "time_s": 21.0,
+        "score": 0.2634,
+        "global_score": 0.2744,
+        "max_crop_score": 0.2525,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1260",
+        "video_id": "V2",
+        "frame_idx": 1260,
+        "time_s": 42.0,
+        "score": 0.2634,
+        "global_score": 0.2727,
+        "max_crop_score": 0.2541,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1335",
+        "video_id": "V2",
+        "frame_idx": 1335,
+        "time_s": 44.5,
+        "score": 0.2629,
+        "global_score": 0.2708,
+        "max_crop_score": 0.255,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1290",
+        "video_id": "V2",
+        "frame_idx": 1290,
+        "time_s": 43.0,
+        "score": 0.2629,
+        "global_score": 0.2725,
+        "max_crop_score": 0.2533,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1305",
+        "video_id": "V2",
+        "frame_idx": 1305,
+        "time_s": 43.5,
+        "score": 0.262,
+        "global_score": 0.2719,
+        "max_crop_score": 0.252,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1320",
+        "video_id": "V2",
+        "frame_idx": 1320,
+        "time_s": 44.0,
+        "score": 0.2618,
+        "global_score": 0.2703,
+        "max_crop_score": 0.2532,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1350",
+        "video_id": "V2",
+        "frame_idx": 1350,
+        "time_s": 45.0,
+        "score": 0.2617,
+        "global_score": 0.2702,
+        "max_crop_score": 0.2532,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::450",
+        "video_id": "V2",
+        "frame_idx": 450,
+        "time_s": 15.0,
+        "score": 0.2615,
+        "global_score": 0.2716,
+        "max_crop_score": 0.2515,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1170",
+        "video_id": "V2",
+        "frame_idx": 1170,
+        "time_s": 39.0,
+        "score": 0.2614,
+        "global_score": 0.2723,
+        "max_crop_score": 0.2504,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1710",
+        "video_id": "V2",
+        "frame_idx": 1710,
+        "time_s": 57.0,
+        "score": 0.2613,
+        "global_score": 0.2732,
+        "max_crop_score": 0.2494,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1425",
+        "video_id": "V2",
+        "frame_idx": 1425,
+        "time_s": 47.5,
+        "score": 0.261,
+        "global_score": 0.2677,
+        "max_crop_score": 0.2544,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1740",
+        "video_id": "V2",
+        "frame_idx": 1740,
+        "time_s": 58.0,
+        "score": 0.261,
+        "global_score": 0.2713,
+        "max_crop_score": 0.2506,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::1365",
+        "video_id": "V2",
+        "frame_idx": 1365,
+        "time_s": 45.5,
+        "score": 0.2607,
+        "global_score": 0.2689,
+        "max_crop_score": 0.2526,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V2::435",
+        "video_id": "V2",
+        "frame_idx": 435,
+        "time_s": 14.5,
+        "score": 0.2607,
+        "global_score": 0.2722,
+        "max_crop_score": 0.2492,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          480,
+          1920,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q17",
+    "text": "Show a light-colored handbag on a black bench beside a seated person wearing a light top.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V1::255",
+      "video_id": "V1",
+      "frame_idx": 255,
+      "time_s": 8.5,
+      "score": 0.2674,
+      "global_score": 0.2544,
+      "max_crop_score": 0.2804,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        480,
+        1329,
+        1080
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V1::255",
+        "video_id": "V1",
+        "frame_idx": 255,
+        "time_s": 8.5,
+        "score": 0.2674,
+        "global_score": 0.2544,
+        "max_crop_score": 0.2804,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1515",
+        "video_id": "V1",
+        "frame_idx": 1515,
+        "time_s": 50.5,
+        "score": 0.2669,
+        "global_score": 0.2366,
+        "max_crop_score": 0.2971,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1170",
+        "video_id": "V1",
+        "frame_idx": 1170,
+        "time_s": 39.0,
+        "score": 0.2668,
+        "global_score": 0.2472,
+        "max_crop_score": 0.2864,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::555",
+        "video_id": "V1",
+        "frame_idx": 555,
+        "time_s": 18.5,
+        "score": 0.2657,
+        "global_score": 0.2443,
+        "max_crop_score": 0.2871,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1155",
+        "video_id": "V1",
+        "frame_idx": 1155,
+        "time_s": 38.5,
+        "score": 0.2653,
+        "global_score": 0.2421,
+        "max_crop_score": 0.2885,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1065",
+        "video_id": "V1",
+        "frame_idx": 1065,
+        "time_s": 35.5,
+        "score": 0.2651,
+        "global_score": 0.2346,
+        "max_crop_score": 0.2956,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1110",
+        "video_id": "V1",
+        "frame_idx": 1110,
+        "time_s": 37.0,
+        "score": 0.2645,
+        "global_score": 0.2355,
+        "max_crop_score": 0.2935,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::465",
+        "video_id": "V1",
+        "frame_idx": 465,
+        "time_s": 15.5,
+        "score": 0.2636,
+        "global_score": 0.2383,
+        "max_crop_score": 0.289,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1755",
+        "video_id": "V1",
+        "frame_idx": 1755,
+        "time_s": 58.5,
+        "score": 0.2635,
+        "global_score": 0.2296,
+        "max_crop_score": 0.2974,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1770",
+        "video_id": "V1",
+        "frame_idx": 1770,
+        "time_s": 59.0,
+        "score": 0.2631,
+        "global_score": 0.2276,
+        "max_crop_score": 0.2987,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::570",
+        "video_id": "V1",
+        "frame_idx": 570,
+        "time_s": 19.0,
+        "score": 0.2627,
+        "global_score": 0.2404,
+        "max_crop_score": 0.2851,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1320",
+        "video_id": "V1",
+        "frame_idx": 1320,
+        "time_s": 44.0,
+        "score": 0.2624,
+        "global_score": 0.2391,
+        "max_crop_score": 0.2857,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::435",
+        "video_id": "V1",
+        "frame_idx": 435,
+        "time_s": 14.5,
+        "score": 0.2614,
+        "global_score": 0.2321,
+        "max_crop_score": 0.2907,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1500",
+        "video_id": "V1",
+        "frame_idx": 1500,
+        "time_s": 50.0,
+        "score": 0.2613,
+        "global_score": 0.2302,
+        "max_crop_score": 0.2923,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::330",
+        "video_id": "V1",
+        "frame_idx": 330,
+        "time_s": 11.0,
+        "score": 0.2613,
+        "global_score": 0.2316,
+        "max_crop_score": 0.291,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          480,
+          1329,
+          1080
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q18",
+    "text": "Find a person in the locker-lined hallway wearing a bright yellow motorcycle helmet.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V4::1440",
+      "video_id": "V4",
+      "frame_idx": 1440,
+      "time_s": 48.0,
+      "score": 0.3008,
+      "global_score": 0.296,
+      "max_crop_score": 0.3056,
+      "best_crop_id": "r1c2",
+      "best_crop_box": [
+        1181,
+        476,
+        1920,
+        1072
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V4::1440",
+        "video_id": "V4",
+        "frame_idx": 1440,
+        "time_s": 48.0,
+        "score": 0.3008,
+        "global_score": 0.296,
+        "max_crop_score": 0.3056,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1680",
+        "video_id": "V4",
+        "frame_idx": 1680,
+        "time_s": 56.0,
+        "score": 0.3007,
+        "global_score": 0.3047,
+        "max_crop_score": 0.2967,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1710",
+        "video_id": "V4",
+        "frame_idx": 1710,
+        "time_s": 57.0,
+        "score": 0.2981,
+        "global_score": 0.3002,
+        "max_crop_score": 0.2961,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::720",
+        "video_id": "V4",
+        "frame_idx": 720,
+        "time_s": 24.0,
+        "score": 0.2971,
+        "global_score": 0.2974,
+        "max_crop_score": 0.2968,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1770",
+        "video_id": "V4",
+        "frame_idx": 1770,
+        "time_s": 59.0,
+        "score": 0.2968,
+        "global_score": 0.3065,
+        "max_crop_score": 0.287,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::930",
+        "video_id": "V4",
+        "frame_idx": 930,
+        "time_s": 31.0,
+        "score": 0.2965,
+        "global_score": 0.3053,
+        "max_crop_score": 0.2878,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::420",
+        "video_id": "V4",
+        "frame_idx": 420,
+        "time_s": 14.0,
+        "score": 0.2964,
+        "global_score": 0.2985,
+        "max_crop_score": 0.2942,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1665",
+        "video_id": "V4",
+        "frame_idx": 1665,
+        "time_s": 55.5,
+        "score": 0.296,
+        "global_score": 0.295,
+        "max_crop_score": 0.2969,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1695",
+        "video_id": "V4",
+        "frame_idx": 1695,
+        "time_s": 56.5,
+        "score": 0.2957,
+        "global_score": 0.2998,
+        "max_crop_score": 0.2916,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1590",
+        "video_id": "V4",
+        "frame_idx": 1590,
+        "time_s": 53.0,
+        "score": 0.2956,
+        "global_score": 0.2957,
+        "max_crop_score": 0.2954,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::705",
+        "video_id": "V4",
+        "frame_idx": 705,
+        "time_s": 23.5,
+        "score": 0.2954,
+        "global_score": 0.2954,
+        "max_crop_score": 0.2954,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1560",
+        "video_id": "V4",
+        "frame_idx": 1560,
+        "time_s": 52.0,
+        "score": 0.2951,
+        "global_score": 0.2987,
+        "max_crop_score": 0.2915,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1785",
+        "video_id": "V4",
+        "frame_idx": 1785,
+        "time_s": 59.5,
+        "score": 0.2949,
+        "global_score": 0.303,
+        "max_crop_score": 0.2868,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::405",
+        "video_id": "V4",
+        "frame_idx": 405,
+        "time_s": 13.5,
+        "score": 0.2946,
+        "global_score": 0.2903,
+        "max_crop_score": 0.2989,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::585",
+        "video_id": "V4",
+        "frame_idx": 585,
+        "time_s": 19.5,
+        "score": 0.2945,
+        "global_score": 0.2945,
+        "max_crop_score": 0.2945,
+        "best_crop_id": "r1c2",
+        "best_crop_box": [
+          1181,
+          476,
+          1920,
+          1072
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q19",
+    "text": "Show an exchange across the snack table as the customer in dark sunglasses reaches toward the seller.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V4::1530",
+      "video_id": "V4",
+      "frame_idx": 1530,
+      "time_s": 51.0,
+      "score": 0.2581,
+      "global_score": 0.2344,
+      "max_crop_score": 0.2817,
+      "best_crop_id": "r1c1",
+      "best_crop_box": [
+        590,
+        476,
+        1329,
+        1072
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V4::1530",
+        "video_id": "V4",
+        "frame_idx": 1530,
+        "time_s": 51.0,
+        "score": 0.2581,
+        "global_score": 0.2344,
+        "max_crop_score": 0.2817,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::525",
+        "video_id": "V4",
+        "frame_idx": 525,
+        "time_s": 17.5,
+        "score": 0.2575,
+        "global_score": 0.2406,
+        "max_crop_score": 0.2744,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::105",
+        "video_id": "V4",
+        "frame_idx": 105,
+        "time_s": 3.5,
+        "score": 0.255,
+        "global_score": 0.237,
+        "max_crop_score": 0.273,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::360",
+        "video_id": "V4",
+        "frame_idx": 360,
+        "time_s": 12.0,
+        "score": 0.2543,
+        "global_score": 0.239,
+        "max_crop_score": 0.2696,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1710",
+        "video_id": "V4",
+        "frame_idx": 1710,
+        "time_s": 57.0,
+        "score": 0.2541,
+        "global_score": 0.2311,
+        "max_crop_score": 0.2771,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::630",
+        "video_id": "V4",
+        "frame_idx": 630,
+        "time_s": 21.0,
+        "score": 0.2539,
+        "global_score": 0.2412,
+        "max_crop_score": 0.2666,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::660",
+        "video_id": "V4",
+        "frame_idx": 660,
+        "time_s": 22.0,
+        "score": 0.2539,
+        "global_score": 0.239,
+        "max_crop_score": 0.2688,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1695",
+        "video_id": "V4",
+        "frame_idx": 1695,
+        "time_s": 56.5,
+        "score": 0.2537,
+        "global_score": 0.2305,
+        "max_crop_score": 0.2769,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1545",
+        "video_id": "V4",
+        "frame_idx": 1545,
+        "time_s": 51.5,
+        "score": 0.2536,
+        "global_score": 0.2258,
+        "max_crop_score": 0.2814,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::600",
+        "video_id": "V4",
+        "frame_idx": 600,
+        "time_s": 20.0,
+        "score": 0.2536,
+        "global_score": 0.2394,
+        "max_crop_score": 0.2678,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::615",
+        "video_id": "V4",
+        "frame_idx": 615,
+        "time_s": 20.5,
+        "score": 0.2534,
+        "global_score": 0.2391,
+        "max_crop_score": 0.2676,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::645",
+        "video_id": "V4",
+        "frame_idx": 645,
+        "time_s": 21.5,
+        "score": 0.253,
+        "global_score": 0.2373,
+        "max_crop_score": 0.2687,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1620",
+        "video_id": "V4",
+        "frame_idx": 1620,
+        "time_s": 54.0,
+        "score": 0.2529,
+        "global_score": 0.2282,
+        "max_crop_score": 0.2776,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1515",
+        "video_id": "V4",
+        "frame_idx": 1515,
+        "time_s": 50.5,
+        "score": 0.2528,
+        "global_score": 0.228,
+        "max_crop_score": 0.2776,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V4::1680",
+        "video_id": "V4",
+        "frame_idx": 1680,
+        "time_s": 56.0,
+        "score": 0.2528,
+        "global_score": 0.2333,
+        "max_crop_score": 0.2723,
+        "best_crop_id": "r1c1",
+        "best_crop_box": [
+          590,
+          476,
+          1329,
+          1072
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  },
+  {
+    "id": "Q20",
+    "text": "Find a red bicycle parked beside the pink bench in the waiting room.",
+    "status": "FOUND",
+    "alpha": 0.5,
+    "top1": {
+      "parent_frame_id": "V1::15",
+      "video_id": "V1",
+      "frame_idx": 15,
+      "time_s": 0.5,
+      "score": 0.2435,
+      "global_score": 0.2243,
+      "max_crop_score": 0.2628,
+      "best_crop_id": "r0c1",
+      "best_crop_box": [
+        590,
+        0,
+        1329,
+        600
+      ],
+      "num_crops_seen": 6
+    },
+    "top_frames": [
+      {
+        "parent_frame_id": "V1::15",
+        "video_id": "V1",
+        "frame_idx": 15,
+        "time_s": 0.5,
+        "score": 0.2435,
+        "global_score": 0.2243,
+        "max_crop_score": 0.2628,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::30",
+        "video_id": "V1",
+        "frame_idx": 30,
+        "time_s": 1.0,
+        "score": 0.2422,
+        "global_score": 0.2213,
+        "max_crop_score": 0.263,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::390",
+        "video_id": "V1",
+        "frame_idx": 390,
+        "time_s": 13.0,
+        "score": 0.2416,
+        "global_score": 0.2109,
+        "max_crop_score": 0.2724,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::255",
+        "video_id": "V1",
+        "frame_idx": 255,
+        "time_s": 8.5,
+        "score": 0.2404,
+        "global_score": 0.2213,
+        "max_crop_score": 0.2594,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1065",
+        "video_id": "V1",
+        "frame_idx": 1065,
+        "time_s": 35.5,
+        "score": 0.2397,
+        "global_score": 0.2115,
+        "max_crop_score": 0.2679,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::405",
+        "video_id": "V1",
+        "frame_idx": 405,
+        "time_s": 13.5,
+        "score": 0.2387,
+        "global_score": 0.2215,
+        "max_crop_score": 0.2559,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1005",
+        "video_id": "V1",
+        "frame_idx": 1005,
+        "time_s": 33.5,
+        "score": 0.2387,
+        "global_score": 0.2059,
+        "max_crop_score": 0.2714,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1110",
+        "video_id": "V1",
+        "frame_idx": 1110,
+        "time_s": 37.0,
+        "score": 0.2381,
+        "global_score": 0.2133,
+        "max_crop_score": 0.2628,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1620",
+        "video_id": "V1",
+        "frame_idx": 1620,
+        "time_s": 54.0,
+        "score": 0.238,
+        "global_score": 0.2145,
+        "max_crop_score": 0.2615,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::855",
+        "video_id": "V1",
+        "frame_idx": 855,
+        "time_s": 28.5,
+        "score": 0.2376,
+        "global_score": 0.2154,
+        "max_crop_score": 0.2598,
+        "best_crop_id": "r0c2",
+        "best_crop_box": [
+          1181,
+          0,
+          1920,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::330",
+        "video_id": "V1",
+        "frame_idx": 330,
+        "time_s": 11.0,
+        "score": 0.2373,
+        "global_score": 0.2229,
+        "max_crop_score": 0.2516,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::375",
+        "video_id": "V1",
+        "frame_idx": 375,
+        "time_s": 12.5,
+        "score": 0.2371,
+        "global_score": 0.2164,
+        "max_crop_score": 0.2577,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::1020",
+        "video_id": "V1",
+        "frame_idx": 1020,
+        "time_s": 34.0,
+        "score": 0.237,
+        "global_score": 0.2045,
+        "max_crop_score": 0.2695,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::600",
+        "video_id": "V1",
+        "frame_idx": 600,
+        "time_s": 20.0,
+        "score": 0.237,
+        "global_score": 0.2211,
+        "max_crop_score": 0.2529,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      },
+      {
+        "parent_frame_id": "V1::420",
+        "video_id": "V1",
+        "frame_idx": 420,
+        "time_s": 14.0,
+        "score": 0.2366,
+        "global_score": 0.2136,
+        "max_crop_score": 0.2596,
+        "best_crop_id": "r0c1",
+        "best_crop_box": [
+          590,
+          0,
+          1329,
+          600
+        ],
+        "num_crops_seen": 6
+      }
+    ]
+  }
+]

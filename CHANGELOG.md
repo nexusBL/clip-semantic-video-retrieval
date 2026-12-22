@@ -2,6 +2,20 @@
 
 All notable changes after the initial Stage 1 assessment materials commit (`7ea5295`) are recorded here.
 
+## [Stage 3 Missing-Match Rejection] - 2026-12-22
+
+### Added
+- Isolated Stage 3 rejection layer preserving all Stage 1 and Stage 2 code/outputs:
+  - `src/rejection.py`: general syntactic focal-phrase extractor, candidate diagnostic signals, configurable acceptance decision rule (`focal_object` / `combined_threshold`), and exact Stage 3 `NOT_FOUND` schema formatting (`{"id": ..., "status": "NOT_FOUND"}`).
+  - `stage3_main.py`: CLI wrapping Stage 2 multi-crop ranking with Stage 3 rejection (`search`, `visualize`).
+  - `tests/test_rejection.py`: 4 deterministic offline tests covering phrase extraction, boundary conditions, exact `FOUND`/`NOT_FOUND` schemas, high-score distractor rejection, and empty query handling.
+- Stage 3 baseline artifacts under `stage_3/baseline/` (`queries_all.json`, `answers.json`, `metrics.json`, `detailed_results.json`, `contact_sheet.jpg`, `ranked_evidence/`).
+- Stage 3 improved artifacts under `stage_3/improved/` (`config.json`, `answers.json`, `metrics.json`, `details.json`, `contact_sheet.jpg`).
+- Documentation: `stage_3/stage3_report.md` and `stage_3/agent_log.md`.
+
+### Notes
+- Using `focal_object` mode with `tau = 0.235` (calibrated strictly on `{Q02, Q03, Q06, Q14, Q16, Q17}`): rejected **4/4** absent/wrong-attribute queries (including held-out `Q18` at `0.3008` and `Q20`), retained **10/16** genuine queries (**8/11** visually correct baseline hits; lost `Q06, Q08, Q17` small objects), with `0 B` extra index storage and `+24.01 ms` avg query latency. All `20` automated tests pass.
+
 ## [Stage 2 Multi-Crop Experiment] - 2026-12-22
 
 ### Added
